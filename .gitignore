@@ -1,0 +1,15 @@
+# local-only material
+_smoke/
+bundle_dl/
+paper/
+*.docx
+smoke*.log
+/logs/
+/data/
+/outputs/
+scripts/watch.sh
+scripts/pod_cmd.sh
+__pycache__/
+*.pyc
+*.pt
+results_bundle.tar.gz

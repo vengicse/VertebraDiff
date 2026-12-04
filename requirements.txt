@@ -1,0 +1,13 @@
+# torch / torchvision come with the RunPod PyTorch image (tested target: torch >= 2.1, CUDA 12.x)
+diffusers==0.31.0
+accelerate>=0.30
+nibabel>=5.2
+scipy>=1.11
+scikit-learn>=1.4
+pandas>=2.1
+openpyxl>=3.1
+matplotlib>=3.8
+torchmetrics[image]==1.4.3
+torch-fidelity==0.3.0
+pypandoc_binary>=1.13
+requests>=2.31

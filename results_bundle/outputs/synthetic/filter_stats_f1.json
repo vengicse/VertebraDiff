@@ -1,0 +1,52 @@
+{
+  "vdiff": {
+    "n_candidates": 1724,
+    "n_kept": 199,
+    "nn_median_real": 11.238967895507812,
+    "kappa_anatomy": 0.2663583490619995,
+    "reject_fidelity": 1443,
+    "reject_ordinal": 1061,
+    "reject_memorisation": 0,
+    "reject_anatomy": 0
+  },
+  "vdiff_realmask": {
+    "n_candidates": 1724,
+    "n_kept": 392,
+    "nn_median_real": 11.238967895507812,
+    "kappa_anatomy": 0.2663583490619995,
+    "reject_fidelity": 1156,
+    "reject_ordinal": 926,
+    "reject_memorisation": 0,
+    "reject_anatomy": 1
+  },
+  "vdiff_nobias": {
+    "n_candidates": 1724,
+    "n_kept": 219,
+    "nn_median_real": 11.238967895507812,
+    "kappa_anatomy": 0.2663583490619995,
+    "reject_fidelity": 1417,
+    "reject_ordinal": 1061,
+    "reject_memorisation": 0,
+    "reject_anatomy": 0
+  },
+  "vdiff_noanat": {
+    "n_candidates": 1724,
+    "n_kept": 215,
+    "nn_median_real": 11.238967895507812,
+    "kappa_anatomy": 0.2663583490619995,
+    "reject_fidelity": 1439,
+    "reject_ordinal": 1090,
+    "reject_memorisation": 0,
+    "reject_anatomy": 1
+  },
+  "vdiff_nomask": {
+    "n_candidates": 1724,
+    "n_kept": 95,
+    "nn_median_real": 11.238967895507812,
+    "kappa_anatomy": NaN,
+    "reject_fidelity": 1580,
+    "reject_ordinal": 1137,
+    "reject_memorisation": 0,
+    "reject_anatomy": 0
+  }
+}

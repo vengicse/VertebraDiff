@@ -1,0 +1,11 @@
+
+     0K .......... .......... ...                             100% 1.56M=0.02sexists dataset-verse19training.zip
+extracting dataset-verse19training.zip
+exists dataset-verse19validation.zip
+extracting dataset-verse19validation.zip
+exists dataset-verse19test.zip
+extracting dataset-verse19test.zip
+exists dataset-verse20training.zip
+extracting dataset-verse20training.zip
+downloading https://osf.io/download/depfb/
+done -> /workspace/VertebraDiff/data/raw

@@ -1,0 +1,2116 @@
+series,level,level_name,region,grade,shape,subject,split19,device,age,sex,vendor,age_group,labelled
+gl003,8,T1,0,-1,,gl003,none,-1,57.0,1,-1,0,0
+gl003,9,T2,0,-1,,gl003,none,-1,57.0,1,-1,0,0
+gl003,10,T3,0,-1,,gl003,none,-1,57.0,1,-1,0,0
+gl003,11,T4,0,-1,,gl003,none,-1,57.0,1,-1,0,0
+gl003,12,T5,0,-1,,gl003,none,-1,57.0,1,-1,0,0
+gl016,8,T1,0,-1,,gl016,none,-1,43.0,1,-1,0,0
+gl016,9,T2,0,-1,,gl016,none,-1,43.0,1,-1,0,0
+gl016,10,T3,0,-1,,gl016,none,-1,43.0,1,-1,0,0
+gl016,11,T4,0,-1,,gl016,none,-1,43.0,1,-1,0,0
+gl047,8,T1,0,-1,,gl047,none,-1,45.0,0,-1,0,0
+gl047,9,T2,0,-1,,gl047,none,-1,45.0,0,-1,0,0
+gl047,10,T3,0,-1,,gl047,none,-1,45.0,0,-1,0,0
+gl047,11,T4,0,-1,,gl047,none,-1,45.0,0,-1,0,0
+gl090,8,T1,0,-1,,gl090,none,-1,50.0,0,-1,0,0
+gl090,9,T2,0,-1,,gl090,none,-1,50.0,0,-1,0,0
+gl090,10,T3,0,-1,,gl090,none,-1,50.0,0,-1,0,0
+gl124,8,T1,0,-1,,gl124,none,-1,23.0,1,-1,0,0
+gl124,9,T2,0,-1,,gl124,none,-1,23.0,1,-1,0,0
+gl124,10,T3,0,-1,,gl124,none,-1,23.0,1,-1,0,0
+gl240,8,T1,0,-1,,gl240,none,-1,59.0,1,-1,0,0
+gl240,9,T2,0,-1,,gl240,none,-1,59.0,1,-1,0,0
+gl240,10,T3,0,-1,,gl240,none,-1,59.0,1,-1,0,0
+gl247,8,T1,0,-1,,gl247,none,-1,73.0,1,-1,1,0
+gl247,9,T2,0,-1,,gl247,none,-1,73.0,1,-1,1,0
+gl247,10,T3,0,-1,,gl247,none,-1,73.0,1,-1,1,0
+gl247,11,T4,0,-1,,gl247,none,-1,73.0,1,-1,1,0
+gl247,12,T5,0,-1,,gl247,none,-1,73.0,1,-1,1,0
+gl247,13,T6,0,-1,,gl247,none,-1,73.0,1,-1,1,0
+gl295,8,T1,0,-1,,gl295,none,-1,27.0,1,-1,0,0
+gl295,9,T2,0,-1,,gl295,none,-1,27.0,1,-1,0,0
+gl295,10,T3,0,-1,,gl295,none,-1,27.0,1,-1,0,0
+gl295,11,T4,0,-1,,gl295,none,-1,27.0,1,-1,0,0
+gl295,12,T5,0,-1,,gl295,none,-1,27.0,1,-1,0,0
+gl364,8,T1,0,-1,,gl364,none,-1,48.0,0,-1,0,0
+gl453,8,T1,0,-1,,gl453,none,-1,41.0,1,-1,0,0
+gl453,9,T2,0,-1,,gl453,none,-1,41.0,1,-1,0,0
+gl453,10,T3,0,-1,,gl453,none,-1,41.0,1,-1,0,0
+verse004,16,T9,1,2,1.0,verse004,training,4,73.9,0,1,1,1
+verse004,17,T10,1,2,1.0,verse004,training,4,73.9,0,1,1,1
+verse004,18,T11,1,0,0.0,verse004,training,4,73.9,0,1,1,1
+verse004,19,T12,1,0,0.0,verse004,training,4,73.9,0,1,1,1
+verse004,20,L1,2,3,3.0,verse004,training,4,73.9,0,1,1,1
+verse004,21,L2,2,0,0.0,verse004,training,4,73.9,0,1,1,1
+verse004,22,L3,2,0,0.0,verse004,training,4,73.9,0,1,1,1
+verse005,20,L1,2,1,2.0,verse005,training,1,74.2,0,0,1,1
+verse005,21,L2,2,1,2.0,verse005,training,1,74.2,0,0,1,1
+verse005,22,L3,2,1,2.0,verse005,training,1,74.2,0,0,1,1
+verse005,23,L4,2,1,2.0,verse005,training,1,74.2,0,0,1,1
+verse005,24,L5,2,0,0.0,verse005,training,1,74.2,0,0,1,1
+verse006,23,L4,2,0,0.0,verse006,training,2,78.9,1,0,1,1
+verse006,24,L5,2,0,0.0,verse006,training,2,78.9,1,0,1,1
+verse007,16,T9,1,0,0.0,verse007,training,3,78.0,0,0,1,1
+verse007,17,T10,1,0,0.0,verse007,training,3,78.0,0,0,1,1
+verse007,18,T11,1,0,0.0,verse007,training,3,78.0,0,0,1,1
+verse007,19,T12,1,2,1.0,verse007,training,3,78.0,0,0,1,1
+verse007,20,L1,2,2,2.0,verse007,training,3,78.0,0,0,1,1
+verse007,21,L2,2,0,0.0,verse007,training,3,78.0,0,0,1,1
+verse007,22,L3,2,0,0.0,verse007,training,3,78.0,0,0,1,1
+verse008,19,T12,1,0,0.0,verse008,training,1,59.8,0,0,0,1
+verse008,20,L1,2,0,0.0,verse008,training,1,59.8,0,0,0,1
+verse008,21,L2,2,2,1.0,verse008,training,1,59.8,0,0,0,1
+verse008,22,L3,2,0,0.0,verse008,training,1,59.8,0,0,0,1
+verse008,23,L4,2,0,0.0,verse008,training,1,59.8,0,0,0,1
+verse008,24,L5,2,0,0.0,verse008,training,1,59.8,0,0,0,1
+verse009,9,T2,0,0,0.0,verse009,training,1,88.2,0,0,1,1
+verse009,10,T3,0,0,0.0,verse009,training,1,88.2,0,0,1,1
+verse009,11,T4,0,0,0.0,verse009,training,1,88.2,0,0,1,1
+verse009,12,T5,0,3,3.0,verse009,training,1,88.2,0,0,1,1
+verse009,13,T6,0,0,0.0,verse009,training,1,88.2,0,0,1,1
+verse009,14,T7,1,1,1.0,verse009,training,1,88.2,0,0,1,1
+verse009,15,T8,1,1,1.0,verse009,training,1,88.2,0,0,1,1
+verse009,16,T9,1,0,0.0,verse009,training,1,88.2,0,0,1,1
+verse009,17,T10,1,0,0.0,verse009,training,1,88.2,0,0,1,1
+verse009,18,T11,1,0,0.0,verse009,training,1,88.2,0,0,1,1
+verse009,19,T12,1,0,0.0,verse009,training,1,88.2,0,0,1,1
+verse009,20,L1,2,1,2.0,verse009,training,1,88.2,0,0,1,1
+verse009,21,L2,2,1,2.0,verse009,training,1,88.2,0,0,1,1
+verse009,22,L3,2,3,2.0,verse009,training,1,88.2,0,0,1,1
+verse009,23,L4,2,2,3.0,verse009,training,1,88.2,0,0,1,1
+verse009,24,L5,2,2,3.0,verse009,training,1,88.2,0,0,1,1
+verse010,20,L1,2,3,1.0,verse010,validation public,1,78.4,0,0,1,1
+verse010,21,L2,2,0,0.0,verse010,validation public,1,78.4,0,0,1,1
+verse010,22,L3,2,0,0.0,verse010,validation public,1,78.4,0,0,1,1
+verse010,23,L4,2,0,0.0,verse010,validation public,1,78.4,0,0,1,1
+verse010,24,L5,2,0,0.0,verse010,validation public,1,78.4,0,0,1,1
+verse011,8,T1,0,1,2.0,verse011,validation public,1,70.9,0,0,1,1
+verse011,9,T2,0,0,0.0,verse011,validation public,1,70.9,0,0,1,1
+verse011,10,T3,0,1,2.0,verse011,validation public,1,70.9,0,0,1,1
+verse011,11,T4,0,0,0.0,verse011,validation public,1,70.9,0,0,1,1
+verse011,12,T5,0,0,0.0,verse011,validation public,1,70.9,0,0,1,1
+verse011,13,T6,0,3,1.0,verse011,validation public,1,70.9,0,0,1,1
+verse011,14,T7,1,1,1.0,verse011,validation public,1,70.9,0,0,1,1
+verse011,15,T8,1,3,1.0,verse011,validation public,1,70.9,0,0,1,1
+verse011,16,T9,1,0,0.0,verse011,validation public,1,70.9,0,0,1,1
+verse011,17,T10,1,0,0.0,verse011,validation public,1,70.9,0,0,1,1
+verse011,18,T11,1,0,0.0,verse011,validation public,1,70.9,0,0,1,1
+verse011,19,T12,1,0,0.0,verse011,validation public,1,70.9,0,0,1,1
+verse012,17,T10,1,0,0.0,verse012,test secret,3,77.4,1,0,1,1
+verse012,18,T11,1,0,0.0,verse012,test secret,3,77.4,1,0,1,1
+verse012,19,T12,1,0,0.0,verse012,test secret,3,77.4,1,0,1,1
+verse012,20,L1,2,3,1.0,verse012,test secret,3,77.4,1,0,1,1
+verse012,21,L2,2,0,0.0,verse012,test secret,3,77.4,1,0,1,1
+verse012,22,L3,2,1,2.0,verse012,test secret,3,77.4,1,0,1,1
+verse013,9,T2,0,0,0.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,10,T3,0,0,0.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,11,T4,0,0,0.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,12,T5,0,0,0.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,13,T6,0,0,0.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,14,T7,1,0,0.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,15,T8,1,0,0.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,16,T9,1,0,0.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,17,T10,1,0,0.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,18,T11,1,0,0.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,19,T12,1,0,0.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,20,L1,2,3,1.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,21,L2,2,2,2.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,22,L3,2,1,2.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,23,L4,2,1,2.0,verse013,validation public,2,60.4,0,0,0,1
+verse013,24,L5,2,1,2.0,verse013,validation public,2,60.4,0,0,0,1
+verse014,20,L1,2,0,0.0,verse014,training,1,72.3,0,0,1,1
+verse014,21,L2,2,0,0.0,verse014,training,1,72.3,0,0,1,1
+verse014,22,L3,2,0,0.0,verse014,training,1,72.3,0,0,1,1
+verse014,23,L4,2,0,0.0,verse014,training,1,72.3,0,0,1,1
+verse014,24,L5,2,0,0.0,verse014,training,1,72.3,0,0,1,1
+verse015,19,T12,1,0,0.0,verse015,training,1,77.1,0,0,1,1
+verse015,20,L1,2,0,0.0,verse015,training,1,77.1,0,0,1,1
+verse015,21,L2,2,0,0.0,verse015,training,1,77.1,0,0,1,1
+verse016,8,T1,0,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,9,T2,0,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,10,T3,0,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,11,T4,0,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,12,T5,0,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,13,T6,0,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,14,T7,1,1,1.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,15,T8,1,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,16,T9,1,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,17,T10,1,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,18,T11,1,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,19,T12,1,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,20,L1,2,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,21,L2,2,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,22,L3,2,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,23,L4,2,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse016,24,L5,2,0,0.0,verse016,validation public,2,65.1,0,0,1,1
+verse018,8,T1,0,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,9,T2,0,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,10,T3,0,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,11,T4,0,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,12,T5,0,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,13,T6,0,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,14,T7,1,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,15,T8,1,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,16,T9,1,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,17,T10,1,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,18,T11,1,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,19,T12,1,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,20,L1,2,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,21,L2,2,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,22,L3,2,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse018,23,L4,2,0,0.0,verse018,validation public,3,65.6,1,0,1,1
+verse020,8,T1,0,0,0.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,9,T2,0,0,0.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,10,T3,0,0,0.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,11,T4,0,0,0.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,12,T5,0,1,2.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,13,T6,0,2,1.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,14,T7,1,0,0.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,15,T8,1,3,3.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,16,T9,1,3,3.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,17,T10,1,0,0.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,18,T11,1,3,2.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,19,T12,1,0,0.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,20,L1,2,3,3.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,21,L2,2,2,2.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,22,L3,2,2,2.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,23,L4,2,0,0.0,verse020,test secret,1,85.8,0,0,1,1
+verse020,24,L5,2,0,0.0,verse020,test secret,1,85.8,0,0,1,1
+verse022,20,L1,2,0,0.0,verse022,validation public,1,69.7,0,0,1,1
+verse022,21,L2,2,0,0.0,verse022,validation public,1,69.7,0,0,1,1
+verse022,22,L3,2,3,3.0,verse022,validation public,1,69.7,0,0,1,1
+verse022,23,L4,2,2,3.0,verse022,validation public,1,69.7,0,0,1,1
+verse022,24,L5,2,0,0.0,verse022,validation public,1,69.7,0,0,1,1
+verse023,18,T11,1,0,0.0,verse023,validation public,1,74.4,0,0,1,1
+verse023,19,T12,1,0,0.0,verse023,validation public,1,74.4,0,0,1,1
+verse023,20,L1,2,1,1.0,verse023,validation public,1,74.4,0,0,1,1
+verse023,21,L2,2,0,0.0,verse023,validation public,1,74.4,0,0,1,1
+verse023,22,L3,2,0,0.0,verse023,validation public,1,74.4,0,0,1,1
+verse023,23,L4,2,0,0.0,verse023,validation public,1,74.4,0,0,1,1
+verse023,24,L5,2,1,2.0,verse023,validation public,1,74.4,0,0,1,1
+verse023,25,L6,2,0,0.0,verse023,validation public,1,74.4,0,0,1,1
+verse024,15,T8,1,0,0.0,verse024,validation public,1,75.9,1,0,1,1
+verse024,16,T9,1,0,0.0,verse024,validation public,1,75.9,1,0,1,1
+verse024,17,T10,1,0,0.0,verse024,validation public,1,75.9,1,0,1,1
+verse024,18,T11,1,0,0.0,verse024,validation public,1,75.9,1,0,1,1
+verse024,19,T12,1,1,2.0,verse024,validation public,1,75.9,1,0,1,1
+verse024,20,L1,2,3,1.0,verse024,validation public,1,75.9,1,0,1,1
+verse024,21,L2,2,0,0.0,verse024,validation public,1,75.9,1,0,1,1
+verse024,22,L3,2,0,0.0,verse024,validation public,1,75.9,1,0,1,1
+verse024,23,L4,2,0,0.0,verse024,validation public,1,75.9,1,0,1,1
+verse024,24,L5,2,0,0.0,verse024,validation public,1,75.9,1,0,1,1
+verse026,14,T7,1,0,0.0,verse026,validation public,1,89.3,1,0,1,1
+verse026,15,T8,1,1,1.0,verse026,validation public,1,89.3,1,0,1,1
+verse026,16,T9,1,0,0.0,verse026,validation public,1,89.3,1,0,1,1
+verse026,17,T10,1,0,0.0,verse026,validation public,1,89.3,1,0,1,1
+verse026,18,T11,1,0,0.0,verse026,validation public,1,89.3,1,0,1,1
+verse026,19,T12,1,3,3.0,verse026,validation public,1,89.3,1,0,1,1
+verse026,20,L1,2,1,1.0,verse026,validation public,1,89.3,1,0,1,1
+verse026,21,L2,2,0,0.0,verse026,validation public,1,89.3,1,0,1,1
+verse026,22,L3,2,0,0.0,verse026,validation public,1,89.3,1,0,1,1
+verse026,23,L4,2,2,2.0,verse026,validation public,1,89.3,1,0,1,1
+verse026,24,L5,2,2,3.0,verse026,validation public,1,89.3,1,0,1,1
+verse029,8,T1,0,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,9,T2,0,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,10,T3,0,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,11,T4,0,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,12,T5,0,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,13,T6,0,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,14,T7,1,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,15,T8,1,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,16,T9,1,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,17,T10,1,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,18,T11,1,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,19,T12,1,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,20,L1,2,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,21,L2,2,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,22,L3,2,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,23,L4,2,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse029,24,L5,2,0,0.0,verse029,test secret,2,50.6,0,0,0,1
+verse030,20,L1,2,2,2.0,verse030,validation public,1,73.3,0,0,1,1
+verse030,21,L2,2,1,2.0,verse030,validation public,1,73.3,0,0,1,1
+verse030,22,L3,2,1,2.0,verse030,validation public,1,73.3,0,0,1,1
+verse030,23,L4,2,0,0.0,verse030,validation public,1,73.3,0,0,1,1
+verse030,24,L5,2,0,0.0,verse030,validation public,1,73.3,0,0,1,1
+verse031,20,L1,2,2,1.0,verse031,training,1,52.8,0,0,0,1
+verse031,21,L2,2,0,0.0,verse031,training,1,52.8,0,0,0,1
+verse031,22,L3,2,0,0.0,verse031,training,1,52.8,0,0,0,1
+verse031,23,L4,2,3,3.0,verse031,training,1,52.8,0,0,0,1
+verse031,24,L5,2,2,1.0,verse031,training,1,52.8,0,0,0,1
+verse032,19,T12,1,0,0.0,verse032,test secret,4,83.3,1,1,1,1
+verse032,20,L1,2,0,0.0,verse032,test secret,4,83.3,1,1,1,1
+verse032,21,L2,2,0,0.0,verse032,test secret,4,83.3,1,1,1,1
+verse032,22,L3,2,0,0.0,verse032,test secret,4,83.3,1,1,1,1
+verse032,23,L4,2,0,0.0,verse032,test secret,4,83.3,1,1,1,1
+verse033,8,T1,0,0,0.0,verse033,training,4,56.8,0,1,0,1
+verse033,9,T2,0,0,0.0,verse033,training,4,56.8,0,1,0,1
+verse033,10,T3,0,0,0.0,verse033,training,4,56.8,0,1,0,1
+verse033,11,T4,0,0,0.0,verse033,training,4,56.8,0,1,0,1
+verse033,12,T5,0,0,0.0,verse033,training,4,56.8,0,1,0,1
+verse033,13,T6,0,2,1.0,verse033,training,4,56.8,0,1,0,1
+verse033,14,T7,1,2,2.0,verse033,training,4,56.8,0,1,0,1
+verse033,15,T8,1,3,2.0,verse033,training,4,56.8,0,1,0,1
+verse033,16,T9,1,2,1.0,verse033,training,4,56.8,0,1,0,1
+verse033,17,T10,1,1,1.0,verse033,training,4,56.8,0,1,0,1
+verse033,18,T11,1,3,1.0,verse033,training,4,56.8,0,1,0,1
+verse033,19,T12,1,2,1.0,verse033,training,4,56.8,0,1,0,1
+verse033,20,L1,2,1,1.0,verse033,training,4,56.8,0,1,0,1
+verse033,21,L2,2,2,2.0,verse033,training,4,56.8,0,1,0,1
+verse033,22,L3,2,0,0.0,verse033,training,4,56.8,0,1,0,1
+verse033,23,L4,2,0,0.0,verse033,training,4,56.8,0,1,0,1
+verse033,24,L5,2,0,0.0,verse033,training,4,56.8,0,1,0,1
+verse034,17,T10,1,0,0.0,verse034,training,4,58.4,1,1,0,1
+verse034,18,T11,1,0,0.0,verse034,training,4,58.4,1,1,0,1
+verse034,19,T12,1,0,0.0,verse034,training,4,58.4,1,1,0,1
+verse034,20,L1,2,0,0.0,verse034,training,4,58.4,1,1,0,1
+verse034,21,L2,2,0,0.0,verse034,training,4,58.4,1,1,0,1
+verse034,22,L3,2,0,0.0,verse034,training,4,58.4,1,1,0,1
+verse034,23,L4,2,0,0.0,verse034,training,4,58.4,1,1,0,1
+verse034,24,L5,2,0,0.0,verse034,training,4,58.4,1,1,0,1
+verse036,21,L2,2,1,1.0,verse036,training,1,61.8,1,0,0,1
+verse038,18,T11,1,0,0.0,verse038,test secret,2,54.1,1,0,0,1
+verse038,19,T12,1,0,0.0,verse038,test secret,2,54.1,1,0,0,1
+verse038,20,L1,2,0,0.0,verse038,test secret,2,54.1,1,0,0,1
+verse038,21,L2,2,0,0.0,verse038,test secret,2,54.1,1,0,0,1
+verse038,22,L3,2,0,0.0,verse038,test secret,2,54.1,1,0,0,1
+verse038,23,L4,2,2,2.0,verse038,test secret,2,54.1,1,0,0,1
+verse038,24,L5,2,0,0.0,verse038,test secret,2,54.1,1,0,0,1
+verse040,16,T9,1,0,0.0,verse040,test secret,4,56.2,0,1,0,1
+verse040,17,T10,1,0,0.0,verse040,test secret,4,56.2,0,1,0,1
+verse040,18,T11,1,0,0.0,verse040,test secret,4,56.2,0,1,0,1
+verse040,19,T12,1,1,2.0,verse040,test secret,4,56.2,0,1,0,1
+verse040,20,L1,2,3,3.0,verse040,test secret,4,56.2,0,1,0,1
+verse040,21,L2,2,1,2.0,verse040,test secret,4,56.2,0,1,0,1
+verse040,22,L3,2,1,2.0,verse040,test secret,4,56.2,0,1,0,1
+verse040,23,L4,2,0,0.0,verse040,test secret,4,56.2,0,1,0,1
+verse041,8,T1,0,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,9,T2,0,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,10,T3,0,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,11,T4,0,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,12,T5,0,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,13,T6,0,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,14,T7,1,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,15,T8,1,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,16,T9,1,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,17,T10,1,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,18,T11,1,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,19,T12,1,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,20,L1,2,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,21,L2,2,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,22,L3,2,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,23,L4,2,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse041,24,L5,2,0,0.0,verse041,validation public,3,60.5,0,0,0,1
+verse043,9,T2,0,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,10,T3,0,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,11,T4,0,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,12,T5,0,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,13,T6,0,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,14,T7,1,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,15,T8,1,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,16,T9,1,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,17,T10,1,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,18,T11,1,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,19,T12,1,2,1.0,verse043,training,1,82.0,0,0,1,1
+verse043,20,L1,2,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,21,L2,2,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,22,L3,2,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,23,L4,2,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse043,24,L5,2,0,0.0,verse043,training,1,82.0,0,0,1,1
+verse046,20,L1,2,0,0.0,verse046,training,1,78.6,0,0,1,1
+verse046,21,L2,2,0,0.0,verse046,training,1,78.6,0,0,1,1
+verse046,22,L3,2,1,2.0,verse046,training,1,78.6,0,0,1,1
+verse046,23,L4,2,1,2.0,verse046,training,1,78.6,0,0,1,1
+verse046,24,L5,2,0,0.0,verse046,training,1,78.6,0,0,1,1
+verse047,8,T1,0,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,9,T2,0,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,10,T3,0,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,11,T4,0,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,12,T5,0,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,13,T6,0,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,14,T7,1,3,3.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,15,T8,1,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,16,T9,1,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,17,T10,1,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,18,T11,1,1,1.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,19,T12,1,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,20,L1,2,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,21,L2,2,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,22,L3,2,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,23,L4,2,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse047,24,L5,2,0,0.0,verse047,validation public,4,80.4,0,1,1,1
+verse048,21,L2,2,0,0.0,verse048,training,1,75.2,0,0,1,1
+verse048,22,L3,2,0,0.0,verse048,training,1,75.2,0,0,1,1
+verse048,23,L4,2,0,0.0,verse048,training,1,75.2,0,0,1,1
+verse048,24,L5,2,0,0.0,verse048,training,1,75.2,0,0,1,1
+verse050,8,T1,0,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,9,T2,0,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,10,T3,0,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,11,T4,0,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,12,T5,0,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,13,T6,0,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,14,T7,1,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,15,T8,1,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,16,T9,1,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,17,T10,1,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,18,T11,1,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,19,T12,1,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,20,L1,2,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,21,L2,2,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,22,L3,2,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,23,L4,2,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse050,24,L5,2,0,0.0,verse050,test secret,2,51.2,1,0,0,1
+verse051,17,T10,1,0,0.0,verse051,training,2,70.0,0,0,1,1
+verse051,18,T11,1,0,0.0,verse051,training,2,70.0,0,0,1,1
+verse051,19,T12,1,0,0.0,verse051,training,2,70.0,0,0,1,1
+verse051,20,L1,2,0,0.0,verse051,training,2,70.0,0,0,1,1
+verse051,21,L2,2,0,0.0,verse051,training,2,70.0,0,0,1,1
+verse051,22,L3,2,0,0.0,verse051,training,2,70.0,0,0,1,1
+verse051,23,L4,2,0,0.0,verse051,training,2,70.0,0,0,1,1
+verse051,24,L5,2,0,0.0,verse051,training,2,70.0,0,0,1,1
+verse053,20,L1,2,0,0.0,verse053,test secret,1,86.3,0,0,1,1
+verse053,21,L2,2,2,1.0,verse053,test secret,1,86.3,0,0,1,1
+verse053,22,L3,2,0,0.0,verse053,test secret,1,86.3,0,0,1,1
+verse054,20,L1,2,0,0.0,verse054,test secret,1,85.9,0,0,1,1
+verse054,21,L2,2,2,3.0,verse054,test secret,1,85.9,0,0,1,1
+verse054,22,L3,2,1,2.0,verse054,test secret,1,85.9,0,0,1,1
+verse054,23,L4,2,0,0.0,verse054,test secret,1,85.9,0,0,1,1
+verse054,24,L5,2,2,2.0,verse054,test secret,1,85.9,0,0,1,1
+verse055,14,T7,1,0,0.0,verse055,test secret,3,64.4,1,0,0,1
+verse055,15,T8,1,0,0.0,verse055,test secret,3,64.4,1,0,0,1
+verse055,16,T9,1,0,0.0,verse055,test secret,3,64.4,1,0,0,1
+verse055,17,T10,1,0,0.0,verse055,test secret,3,64.4,1,0,0,1
+verse055,18,T11,1,0,0.0,verse055,test secret,3,64.4,1,0,0,1
+verse055,19,T12,1,0,0.0,verse055,test secret,3,64.4,1,0,0,1
+verse055,20,L1,2,0,0.0,verse055,test secret,3,64.4,1,0,0,1
+verse055,21,L2,2,0,0.0,verse055,test secret,3,64.4,1,0,0,1
+verse055,22,L3,2,0,0.0,verse055,test secret,3,64.4,1,0,0,1
+verse055,23,L4,2,0,0.0,verse055,test secret,3,64.4,1,0,0,1
+verse055,24,L5,2,0,0.0,verse055,test secret,3,64.4,1,0,0,1
+verse056,18,T11,1,0,0.0,verse056,training,4,78.3,0,1,1,1
+verse056,19,T12,1,2,2.0,verse056,training,4,78.3,0,1,1,1
+verse056,23,L4,2,2,1.0,verse056,training,4,78.3,0,1,1,1
+verse058,19,T12,1,0,0.0,verse058,validation public,3,79.3,0,0,1,1
+verse058,20,L1,2,0,0.0,verse058,validation public,3,79.3,0,0,1,1
+verse058,21,L2,2,0,0.0,verse058,validation public,3,79.3,0,0,1,1
+verse058,22,L3,2,0,0.0,verse058,validation public,3,79.3,0,0,1,1
+verse058,23,L4,2,0,0.0,verse058,validation public,3,79.3,0,0,1,1
+verse058,24,L5,2,0,0.0,verse058,validation public,3,79.3,0,0,1,1
+verse059,14,T7,1,0,0.0,verse059,test secret,1,61.6,1,0,0,1
+verse059,15,T8,1,0,0.0,verse059,test secret,1,61.6,1,0,0,1
+verse059,16,T9,1,2,2.0,verse059,test secret,1,61.6,1,0,0,1
+verse059,17,T10,1,0,0.0,verse059,test secret,1,61.6,1,0,0,1
+verse059,18,T11,1,0,0.0,verse059,test secret,1,61.6,1,0,0,1
+verse059,19,T12,1,2,3.0,verse059,test secret,1,61.6,1,0,0,1
+verse059,20,L1,2,1,1.0,verse059,test secret,1,61.6,1,0,0,1
+verse060,19,T12,1,0,0.0,verse060,training,4,80.0,0,1,1,1
+verse060,20,L1,2,2,2.0,verse060,training,4,80.0,0,1,1,1
+verse060,21,L2,2,1,2.0,verse060,training,4,80.0,0,1,1,1
+verse060,22,L3,2,2,2.0,verse060,training,4,80.0,0,1,1,1
+verse060,23,L4,2,1,2.0,verse060,training,4,80.0,0,1,1,1
+verse060,24,L5,2,3,3.0,verse060,training,4,80.0,0,1,1,1
+verse061,17,T10,1,0,0.0,verse061,training,3,70.7,1,0,1,1
+verse061,18,T11,1,0,0.0,verse061,training,3,70.7,1,0,1,1
+verse061,19,T12,1,0,0.0,verse061,training,3,70.7,1,0,1,1
+verse061,20,L1,2,2,1.0,verse061,training,3,70.7,1,0,1,1
+verse061,21,L2,2,2,3.0,verse061,training,3,70.7,1,0,1,1
+verse061,22,L3,2,0,0.0,verse061,training,3,70.7,1,0,1,1
+verse061,23,L4,2,0,0.0,verse061,training,3,70.7,1,0,1,1
+verse061,24,L5,2,0,0.0,verse061,training,3,70.7,1,0,1,1
+verse063,20,L1,2,0,0.0,verse063,training,1,56.2,1,0,0,1
+verse064,9,T2,0,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,10,T3,0,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,11,T4,0,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,12,T5,0,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,13,T6,0,1,1.0,verse064,training,1,56.8,0,0,0,1
+verse064,14,T7,1,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,15,T8,1,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,16,T9,1,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,17,T10,1,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,18,T11,1,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,19,T12,1,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,20,L1,2,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,21,L2,2,2,3.0,verse064,training,1,56.8,0,0,0,1
+verse064,22,L3,2,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,23,L4,2,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse064,24,L5,2,0,0.0,verse064,training,1,56.8,0,0,0,1
+verse065,21,L2,2,0,0.0,verse065,training,1,77.8,0,0,1,1
+verse065,22,L3,2,0,0.0,verse065,training,1,77.8,0,0,1,1
+verse065,23,L4,2,0,0.0,verse065,training,1,77.8,0,0,1,1
+verse065,24,L5,2,0,0.0,verse065,training,1,77.8,0,0,1,1
+verse066,20,L1,2,1,1.0,verse066,test secret,1,57.1,0,0,0,1
+verse066,21,L2,2,0,0.0,verse066,test secret,1,57.1,0,0,0,1
+verse066,22,L3,2,0,0.0,verse066,test secret,1,57.1,0,0,0,1
+verse066,23,L4,2,0,0.0,verse066,test secret,1,57.1,0,0,0,1
+verse066,24,L5,2,0,0.0,verse066,test secret,1,57.1,0,0,0,1
+verse067,15,T8,1,0,0.0,verse067,validation public,4,60.6,0,1,0,1
+verse067,16,T9,1,0,0.0,verse067,validation public,4,60.6,0,1,0,1
+verse067,17,T10,1,0,0.0,verse067,validation public,4,60.6,0,1,0,1
+verse067,18,T11,1,0,0.0,verse067,validation public,4,60.6,0,1,0,1
+verse067,19,T12,1,0,0.0,verse067,validation public,4,60.6,0,1,0,1
+verse067,20,L1,2,0,0.0,verse067,validation public,4,60.6,0,1,0,1
+verse067,21,L2,2,0,0.0,verse067,validation public,4,60.6,0,1,0,1
+verse067,22,L3,2,0,0.0,verse067,validation public,4,60.6,0,1,0,1
+verse067,23,L4,2,0,0.0,verse067,validation public,4,60.6,0,1,0,1
+verse067,24,L5,2,0,0.0,verse067,validation public,4,60.6,0,1,0,1
+verse068,16,T9,1,0,0.0,verse068,training,2,74.9,0,0,1,1
+verse068,17,T10,1,0,0.0,verse068,training,2,74.9,0,0,1,1
+verse068,18,T11,1,0,0.0,verse068,training,2,74.9,0,0,1,1
+verse068,19,T12,1,0,0.0,verse068,training,2,74.9,0,0,1,1
+verse068,20,L1,2,3,3.0,verse068,training,2,74.9,0,0,1,1
+verse068,21,L2,2,3,1.0,verse068,training,2,74.9,0,0,1,1
+verse068,22,L3,2,0,0.0,verse068,training,2,74.9,0,0,1,1
+verse068,23,L4,2,0,0.0,verse068,training,2,74.9,0,0,1,1
+verse068,24,L5,2,0,0.0,verse068,training,2,74.9,0,0,1,1
+verse070,16,T9,1,0,0.0,verse070,test secret,1,73.4,0,0,1,1
+verse070,17,T10,1,0,0.0,verse070,test secret,1,73.4,0,0,1,1
+verse070,18,T11,1,1,2.0,verse070,test secret,1,73.4,0,0,1,1
+verse070,19,T12,1,1,2.0,verse070,test secret,1,73.4,0,0,1,1
+verse070,20,L1,2,3,1.0,verse070,test secret,1,73.4,0,0,1,1
+verse070,21,L2,2,0,0.0,verse070,test secret,1,73.4,0,0,1,1
+verse070,22,L3,2,0,0.0,verse070,test secret,1,73.4,0,0,1,1
+verse070,23,L4,2,0,0.0,verse070,test secret,1,73.4,0,0,1,1
+verse070,24,L5,2,0,0.0,verse070,test secret,1,73.4,0,0,1,1
+verse071,20,L1,2,0,0.0,verse071,validation public,3,57.2,0,0,0,1
+verse071,21,L2,2,0,0.0,verse071,validation public,3,57.2,0,0,0,1
+verse071,22,L3,2,0,0.0,verse071,validation public,3,57.2,0,0,0,1
+verse071,23,L4,2,0,0.0,verse071,validation public,3,57.2,0,0,0,1
+verse071,24,L5,2,0,0.0,verse071,validation public,3,57.2,0,0,0,1
+verse072,19,T12,1,0,0.0,verse072,training,1,83.9,0,0,1,1
+verse072,20,L1,2,0,0.0,verse072,training,1,83.9,0,0,1,1
+verse072,21,L2,2,1,2.0,verse072,training,1,83.9,0,0,1,1
+verse072,22,L3,2,0,0.0,verse072,training,1,83.9,0,0,1,1
+verse072,23,L4,2,0,0.0,verse072,training,1,83.9,0,0,1,1
+verse072,24,L5,2,0,0.0,verse072,training,1,83.9,0,0,1,1
+verse073,20,L1,2,0,0.0,verse073,validation public,1,75.5,0,0,1,1
+verse073,21,L2,2,0,0.0,verse073,validation public,1,75.5,0,0,1,1
+verse073,22,L3,2,0,0.0,verse073,validation public,1,75.5,0,0,1,1
+verse073,23,L4,2,0,0.0,verse073,validation public,1,75.5,0,0,1,1
+verse073,24,L5,2,0,0.0,verse073,validation public,1,75.5,0,0,1,1
+verse074,8,T1,0,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,9,T2,0,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,10,T3,0,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,11,T4,0,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,12,T5,0,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,13,T6,0,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,14,T7,1,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,15,T8,1,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,16,T9,1,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,17,T10,1,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,18,T11,1,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,19,T12,1,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,20,L1,2,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,21,L2,2,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,22,L3,2,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,23,L4,2,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse074,24,L5,2,0,0.0,verse074,training,3,63.9,1,0,0,1
+verse075,16,T9,1,0,0.0,verse075,training,2,56.6,0,0,0,1
+verse075,17,T10,1,0,0.0,verse075,training,2,56.6,0,0,0,1
+verse075,18,T11,1,0,0.0,verse075,training,2,56.6,0,0,0,1
+verse075,19,T12,1,0,0.0,verse075,training,2,56.6,0,0,0,1
+verse075,20,L1,2,0,0.0,verse075,training,2,56.6,0,0,0,1
+verse075,21,L2,2,0,0.0,verse075,training,2,56.6,0,0,0,1
+verse075,22,L3,2,0,0.0,verse075,training,2,56.6,0,0,0,1
+verse076,20,L1,2,0,0.0,verse076,training,1,71.6,0,0,1,1
+verse076,21,L2,2,0,0.0,verse076,training,1,71.6,0,0,1,1
+verse076,22,L3,2,1,2.0,verse076,training,1,71.6,0,0,1,1
+verse076,23,L4,2,1,2.0,verse076,training,1,71.6,0,0,1,1
+verse076,24,L5,2,0,0.0,verse076,training,1,71.6,0,0,1,1
+verse078,19,T12,1,0,0.0,verse078,validation public,1,80.3,0,0,1,1
+verse078,20,L1,2,3,3.0,verse078,validation public,1,80.3,0,0,1,1
+verse078,21,L2,2,0,0.0,verse078,validation public,1,80.3,0,0,1,1
+verse078,22,L3,2,0,0.0,verse078,validation public,1,80.3,0,0,1,1
+verse078,23,L4,2,0,0.0,verse078,validation public,1,80.3,0,0,1,1
+verse078,24,L5,2,0,0.0,verse078,validation public,1,80.3,0,0,1,1
+verse080,11,T4,0,2,2.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,12,T5,0,0,0.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,13,T6,0,0,0.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,14,T7,1,1,1.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,15,T8,1,1,1.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,16,T9,1,2,1.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,17,T10,1,0,0.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,18,T11,1,0,0.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,19,T12,1,0,0.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,20,L1,2,2,2.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,21,L2,2,1,2.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,22,L3,2,0,0.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,23,L4,2,2,2.0,verse080,validation public,1,76.9,0,0,1,1
+verse080,24,L5,2,1,2.0,verse080,validation public,1,76.9,0,0,1,1
+verse081,18,T11,1,1,2.0,verse081,test secret,1,81.3,0,0,1,1
+verse081,19,T12,1,1,2.0,verse081,test secret,1,81.3,0,0,1,1
+verse081,20,L1,2,3,3.0,verse081,test secret,1,81.3,0,0,1,1
+verse081,21,L2,2,1,2.0,verse081,test secret,1,81.3,0,0,1,1
+verse082,8,T1,0,0,0.0,verse082,training,2,52.9,1,0,0,1
+verse082,9,T2,0,0,0.0,verse082,training,2,52.9,1,0,0,1
+verse082,10,T3,0,1,2.0,verse082,training,2,52.9,1,0,0,1
+verse082,11,T4,0,0,0.0,verse082,training,2,52.9,1,0,0,1
+verse082,12,T5,0,1,2.0,verse082,training,2,52.9,1,0,0,1
+verse082,13,T6,0,0,0.0,verse082,training,2,52.9,1,0,0,1
+verse082,14,T7,1,0,0.0,verse082,training,2,52.9,1,0,0,1
+verse082,15,T8,1,0,0.0,verse082,training,2,52.9,1,0,0,1
+verse082,16,T9,1,0,0.0,verse082,training,2,52.9,1,0,0,1
+verse082,17,T10,1,1,2.0,verse082,training,2,52.9,1,0,0,1
+verse082,18,T11,1,0,0.0,verse082,training,2,52.9,1,0,0,1
+verse082,19,T12,1,3,2.0,verse082,training,2,52.9,1,0,0,1
+verse082,20,L1,2,2,2.0,verse082,training,2,52.9,1,0,0,1
+verse082,21,L2,2,1,2.0,verse082,training,2,52.9,1,0,0,1
+verse082,22,L3,2,1,2.0,verse082,training,2,52.9,1,0,0,1
+verse082,23,L4,2,3,2.0,verse082,training,2,52.9,1,0,0,1
+verse082,24,L5,2,2,3.0,verse082,training,2,52.9,1,0,0,1
+verse083,20,L1,2,1,1.0,verse083,test secret,4,62.8,0,1,0,1
+verse083,21,L2,2,0,0.0,verse083,test secret,4,62.8,0,1,0,1
+verse083,22,L3,2,0,0.0,verse083,test secret,4,62.8,0,1,0,1
+verse083,23,L4,2,1,2.0,verse083,test secret,4,62.8,0,1,0,1
+verse083,24,L5,2,0,0.0,verse083,test secret,4,62.8,0,1,0,1
+verse083,25,L6,2,0,0.0,verse083,test secret,4,62.8,0,1,0,1
+verse085,20,L1,2,1,1.0,verse085,test secret,1,79.2,1,0,1,1
+verse085,21,L2,2,1,1.0,verse085,test secret,1,79.2,1,0,1,1
+verse085,22,L3,2,0,0.0,verse085,test secret,1,79.2,1,0,1,1
+verse085,23,L4,2,0,0.0,verse085,test secret,1,79.2,1,0,1,1
+verse085,24,L5,2,0,0.0,verse085,test secret,1,79.2,1,0,1,1
+verse088,16,T9,1,0,0.0,verse088,training,2,60.8,1,0,0,1
+verse088,17,T10,1,0,0.0,verse088,training,2,60.8,1,0,0,1
+verse088,18,T11,1,0,0.0,verse088,training,2,60.8,1,0,0,1
+verse088,19,T12,1,0,0.0,verse088,training,2,60.8,1,0,0,1
+verse088,20,L1,2,0,0.0,verse088,training,2,60.8,1,0,0,1
+verse088,21,L2,2,0,0.0,verse088,training,2,60.8,1,0,0,1
+verse088,22,L3,2,0,0.0,verse088,training,2,60.8,1,0,0,1
+verse088,23,L4,2,0,0.0,verse088,training,2,60.8,1,0,0,1
+verse088,24,L5,2,0,0.0,verse088,training,2,60.8,1,0,0,1
+verse089,18,T11,1,0,0.0,verse089,test secret,4,77.9,1,1,1,1
+verse089,19,T12,1,0,0.0,verse089,test secret,4,77.9,1,1,1,1
+verse089,20,L1,2,0,0.0,verse089,test secret,4,77.9,1,1,1,1
+verse089,21,L2,2,0,0.0,verse089,test secret,4,77.9,1,1,1,1
+verse089,22,L3,2,0,0.0,verse089,test secret,4,77.9,1,1,1,1
+verse089,23,L4,2,1,2.0,verse089,test secret,4,77.9,1,1,1,1
+verse089,24,L5,2,0,0.0,verse089,test secret,4,77.9,1,1,1,1
+verse091,8,T1,0,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse091,9,T2,0,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse091,10,T3,0,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse091,11,T4,0,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse091,12,T5,0,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse091,13,T6,0,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse091,14,T7,1,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse091,15,T8,1,1,2.0,verse091,training,2,77.2,0,0,1,1
+verse091,16,T9,1,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse091,17,T10,1,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse091,18,T11,1,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse091,19,T12,1,1,1.0,verse091,training,2,77.2,0,0,1,1
+verse091,20,L1,2,1,1.0,verse091,training,2,77.2,0,0,1,1
+verse091,21,L2,2,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse091,22,L3,2,1,2.0,verse091,training,2,77.2,0,0,1,1
+verse091,23,L4,2,1,2.0,verse091,training,2,77.2,0,0,1,1
+verse091,24,L5,2,0,0.0,verse091,training,2,77.2,0,0,1,1
+verse092,8,T1,0,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,9,T2,0,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,10,T3,0,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,11,T4,0,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,12,T5,0,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,13,T6,0,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,14,T7,1,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,15,T8,1,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,16,T9,1,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,17,T10,1,2,1.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,18,T11,1,3,1.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,19,T12,1,1,1.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,20,L1,2,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,21,L2,2,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,22,L3,2,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,23,L4,2,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse092,24,L5,2,0,0.0,verse092,test secret,3,71.4,1,0,1,1
+verse093,16,T9,1,0,0.0,verse093,validation public,3,75.0,0,0,1,1
+verse093,17,T10,1,0,0.0,verse093,validation public,3,75.0,0,0,1,1
+verse093,20,L1,2,3,3.0,verse093,validation public,3,75.0,0,0,1,1
+verse093,23,L4,2,2,2.0,verse093,validation public,3,75.0,0,0,1,1
+verse093,24,L5,2,0,0.0,verse093,validation public,3,75.0,0,0,1,1
+verse095,8,T1,0,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,9,T2,0,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,10,T3,0,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,11,T4,0,2,1.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,12,T5,0,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,13,T6,0,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,14,T7,1,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,15,T8,1,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,16,T9,1,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,17,T10,1,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,18,T11,1,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,19,T12,1,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,20,L1,2,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,21,L2,2,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,22,L3,2,1,2.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,23,L4,2,2,3.0,verse095,validation public,4,67.1,0,1,1,1
+verse095,24,L5,2,0,0.0,verse095,validation public,4,67.1,0,1,1,1
+verse096,8,T1,0,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,9,T2,0,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,10,T3,0,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,11,T4,0,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,12,T5,0,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,13,T6,0,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,14,T7,1,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,15,T8,1,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,16,T9,1,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,17,T10,1,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,18,T11,1,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,19,T12,1,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,20,L1,2,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,21,L2,2,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,22,L3,2,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,23,L4,2,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse096,24,L5,2,0,0.0,verse096,training,2,59.9,0,0,0,1
+verse097,8,T1,0,0,0.0,verse097,training,3,90.2,0,0,1,1
+verse097,9,T2,0,1,2.0,verse097,training,3,90.2,0,0,1,1
+verse097,10,T3,0,3,3.0,verse097,training,3,90.2,0,0,1,1
+verse097,11,T4,0,1,1.0,verse097,training,3,90.2,0,0,1,1
+verse097,12,T5,0,1,1.0,verse097,training,3,90.2,0,0,1,1
+verse097,13,T6,0,1,1.0,verse097,training,3,90.2,0,0,1,1
+verse097,14,T7,1,1,1.0,verse097,training,3,90.2,0,0,1,1
+verse097,15,T8,1,1,2.0,verse097,training,3,90.2,0,0,1,1
+verse097,16,T9,1,1,1.0,verse097,training,3,90.2,0,0,1,1
+verse097,17,T10,1,1,2.0,verse097,training,3,90.2,0,0,1,1
+verse097,18,T11,1,0,0.0,verse097,training,3,90.2,0,0,1,1
+verse097,19,T12,1,0,0.0,verse097,training,3,90.2,0,0,1,1
+verse097,20,L1,2,2,1.0,verse097,training,3,90.2,0,0,1,1
+verse097,21,L2,2,1,2.0,verse097,training,3,90.2,0,0,1,1
+verse097,22,L3,2,2,2.0,verse097,training,3,90.2,0,0,1,1
+verse097,23,L4,2,0,0.0,verse097,training,3,90.2,0,0,1,1
+verse097,24,L5,2,0,0.0,verse097,training,3,90.2,0,0,1,1
+verse100,16,T9,1,0,0.0,verse100,training,2,66.4,1,0,1,1
+verse100,17,T10,1,0,0.0,verse100,training,2,66.4,1,0,1,1
+verse100,18,T11,1,0,0.0,verse100,training,2,66.4,1,0,1,1
+verse100,19,T12,1,0,0.0,verse100,training,2,66.4,1,0,1,1
+verse100,20,L1,2,0,0.0,verse100,training,2,66.4,1,0,1,1
+verse100,21,L2,2,0,0.0,verse100,training,2,66.4,1,0,1,1
+verse100,22,L3,2,0,0.0,verse100,training,2,66.4,1,0,1,1
+verse100,23,L4,2,0,0.0,verse100,training,2,66.4,1,0,1,1
+verse101,8,T1,0,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,9,T2,0,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,10,T3,0,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,11,T4,0,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,12,T5,0,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,13,T6,0,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,14,T7,1,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,15,T8,1,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,16,T9,1,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,17,T10,1,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,18,T11,1,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,19,T12,1,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,20,L1,2,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,21,L2,2,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,22,L3,2,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,23,L4,2,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse101,24,L5,2,0,0.0,verse101,test secret,2,52.7,0,0,0,1
+verse102,20,L1,2,0,0.0,verse102,training,2,81.2,1,0,1,1
+verse102,21,L2,2,0,0.0,verse102,training,2,81.2,1,0,1,1
+verse102,22,L3,2,2,2.0,verse102,training,2,81.2,1,0,1,1
+verse102,23,L4,2,0,0.0,verse102,training,2,81.2,1,0,1,1
+verse102,24,L5,2,0,0.0,verse102,training,2,81.2,1,0,1,1
+verse104,9,T2,0,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse104,10,T3,0,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse104,11,T4,0,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse104,12,T5,0,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse104,13,T6,0,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse104,14,T7,1,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse104,15,T8,1,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse104,16,T9,1,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse104,17,T10,1,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse104,18,T11,1,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse104,19,T12,1,2,1.0,verse104,training,1,66.7,0,0,1,1
+verse104,20,L1,2,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse104,21,L2,2,2,1.0,verse104,training,1,66.7,0,0,1,1
+verse104,22,L3,2,1,2.0,verse104,training,1,66.7,0,0,1,1
+verse104,23,L4,2,2,2.0,verse104,training,1,66.7,0,0,1,1
+verse104,24,L5,2,0,0.0,verse104,training,1,66.7,0,0,1,1
+verse105,9,T2,0,0,0.0,verse105,training,1,74.1,0,0,1,1
+verse105,10,T3,0,0,0.0,verse105,training,1,74.1,0,0,1,1
+verse105,11,T4,0,0,0.0,verse105,training,1,74.1,0,0,1,1
+verse105,12,T5,0,0,0.0,verse105,training,1,74.1,0,0,1,1
+verse105,13,T6,0,2,2.0,verse105,training,1,74.1,0,0,1,1
+verse105,14,T7,1,3,3.0,verse105,training,1,74.1,0,0,1,1
+verse105,15,T8,1,2,1.0,verse105,training,1,74.1,0,0,1,1
+verse105,16,T9,1,0,0.0,verse105,training,1,74.1,0,0,1,1
+verse105,17,T10,1,0,0.0,verse105,training,1,74.1,0,0,1,1
+verse107,19,T12,1,0,0.0,verse107,training,3,74.1,0,0,1,1
+verse107,20,L1,2,0,0.0,verse107,training,3,74.1,0,0,1,1
+verse107,21,L2,2,0,0.0,verse107,training,3,74.1,0,0,1,1
+verse107,22,L3,2,0,0.0,verse107,training,3,74.1,0,0,1,1
+verse107,23,L4,2,0,0.0,verse107,training,3,74.1,0,0,1,1
+verse107,24,L5,2,0,0.0,verse107,training,3,74.1,0,0,1,1
+verse108,8,T1,0,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,9,T2,0,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,10,T3,0,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,11,T4,0,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,12,T5,0,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,13,T6,0,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,14,T7,1,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,15,T8,1,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,16,T9,1,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,17,T10,1,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,18,T11,1,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,19,T12,1,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,20,L1,2,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,21,L2,2,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,22,L3,2,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,23,L4,2,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse108,24,L5,2,0,0.0,verse108,test secret,3,51.9,0,0,0,1
+verse111,18,T11,1,0,0.0,verse111,training,1,79.7,0,0,1,1
+verse111,19,T12,1,0,0.0,verse111,training,1,79.7,0,0,1,1
+verse111,20,L1,2,0,0.0,verse111,training,1,79.7,0,0,1,1
+verse111,21,L2,2,2,1.0,verse111,training,1,79.7,0,0,1,1
+verse111,22,L3,2,3,2.0,verse111,training,1,79.7,0,0,1,1
+verse111,23,L4,2,2,2.0,verse111,training,1,79.7,0,0,1,1
+verse111,24,L5,2,0,0.0,verse111,training,1,79.7,0,0,1,1
+verse112,8,T1,0,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,9,T2,0,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,10,T3,0,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,11,T4,0,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,12,T5,0,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,13,T6,0,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,14,T7,1,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,15,T8,1,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,16,T9,1,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,17,T10,1,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,18,T11,1,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,19,T12,1,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,20,L1,2,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,21,L2,2,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,22,L3,2,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,23,L4,2,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse112,24,L5,2,0,0.0,verse112,training,3,55.8,0,0,0,1
+verse113,21,L2,2,0,0.0,verse113,training,1,61.1,0,0,0,1
+verse113,22,L3,2,0,0.0,verse113,training,1,61.1,0,0,0,1
+verse113,23,L4,2,1,2.0,verse113,training,1,61.1,0,0,0,1
+verse113,24,L5,2,3,3.0,verse113,training,1,61.1,0,0,0,1
+verse113,25,L6,2,0,0.0,verse113,training,1,61.1,0,0,0,1
+verse116,24,L5,2,0,0.0,verse116,validation public,3,66.3,1,0,1,1
+verse119,8,T1,0,0,0.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,9,T2,0,0,0.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,10,T3,0,1,2.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,11,T4,0,1,2.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,12,T5,0,0,0.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,13,T6,0,0,0.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,14,T7,1,1,2.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,15,T8,1,2,1.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,16,T9,1,0,0.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,17,T10,1,0,0.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,18,T11,1,0,0.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,19,T12,1,2,3.0,verse119,test secret,4,81.0,0,1,1,1
+verse119,20,L1,2,0,0.0,verse119,test secret,4,81.0,0,1,1,1
+verse122,8,T1,0,0,0.0,verse122,training,1,80.1,0,0,1,1
+verse122,9,T2,0,0,0.0,verse122,training,1,80.1,0,0,1,1
+verse122,10,T3,0,0,0.0,verse122,training,1,80.1,0,0,1,1
+verse122,11,T4,0,0,0.0,verse122,training,1,80.1,0,0,1,1
+verse122,12,T5,0,1,2.0,verse122,training,1,80.1,0,0,1,1
+verse122,13,T6,0,2,1.0,verse122,training,1,80.1,0,0,1,1
+verse122,14,T7,1,3,1.0,verse122,training,1,80.1,0,0,1,1
+verse122,15,T8,1,0,0.0,verse122,training,1,80.1,0,0,1,1
+verse122,16,T9,1,0,0.0,verse122,training,1,80.1,0,0,1,1
+verse122,17,T10,1,0,0.0,verse122,training,1,80.1,0,0,1,1
+verse122,19,T12,1,0,0.0,verse122,training,1,80.1,0,0,1,1
+verse122,20,L1,2,3,2.0,verse122,training,1,80.1,0,0,1,1
+verse122,21,L2,2,2,2.0,verse122,training,1,80.1,0,0,1,1
+verse122,22,L3,2,1,2.0,verse122,training,1,80.1,0,0,1,1
+verse122,23,L4,2,2,1.0,verse122,training,1,80.1,0,0,1,1
+verse122,24,L5,2,0,0.0,verse122,training,1,80.1,0,0,1,1
+verse124,20,L1,2,1,2.0,verse124,validation public,1,73.4,1,0,1,1
+verse124,21,L2,2,2,2.0,verse124,validation public,1,73.4,1,0,1,1
+verse124,22,L3,2,2,2.0,verse124,validation public,1,73.4,1,0,1,1
+verse124,23,L4,2,2,2.0,verse124,validation public,1,73.4,1,0,1,1
+verse124,24,L5,2,1,2.0,verse124,validation public,1,73.4,1,0,1,1
+verse125,9,T2,0,0,0.0,verse125,validation public,2,84.8,0,0,1,1
+verse125,10,T3,0,1,2.0,verse125,validation public,2,84.8,0,0,1,1
+verse125,11,T4,0,0,0.0,verse125,validation public,2,84.8,0,0,1,1
+verse125,12,T5,0,0,0.0,verse125,validation public,2,84.8,0,0,1,1
+verse125,13,T6,0,3,3.0,verse125,validation public,2,84.8,0,0,1,1
+verse125,14,T7,1,0,0.0,verse125,validation public,2,84.8,0,0,1,1
+verse125,15,T8,1,0,0.0,verse125,validation public,2,84.8,0,0,1,1
+verse125,16,T9,1,1,2.0,verse125,validation public,2,84.8,0,0,1,1
+verse125,17,T10,1,1,2.0,verse125,validation public,2,84.8,0,0,1,1
+verse125,18,T11,1,1,1.0,verse125,validation public,2,84.8,0,0,1,1
+verse125,19,T12,1,2,1.0,verse125,validation public,2,84.8,0,0,1,1
+verse125,20,L1,2,2,1.0,verse125,validation public,2,84.8,0,0,1,1
+verse127,8,T1,0,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,9,T2,0,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,10,T3,0,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,11,T4,0,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,12,T5,0,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,13,T6,0,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,14,T7,1,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,15,T8,1,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,16,T9,1,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,17,T10,1,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,18,T11,1,2,1.0,verse127,training,3,70.9,0,0,1,1
+verse127,19,T12,1,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,20,L1,2,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,21,L2,2,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,22,L3,2,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,23,L4,2,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse127,24,L5,2,0,0.0,verse127,training,3,70.9,0,0,1,1
+verse130,15,T8,1,0,0.0,verse130,test secret,1,55.8,0,0,0,1
+verse130,16,T9,1,0,0.0,verse130,test secret,1,55.8,0,0,0,1
+verse130,17,T10,1,2,2.0,verse130,test secret,1,55.8,0,0,0,1
+verse130,18,T11,1,1,1.0,verse130,test secret,1,55.8,0,0,0,1
+verse130,19,T12,1,3,3.0,verse130,test secret,1,55.8,0,0,0,1
+verse130,20,L1,2,0,0.0,verse130,test secret,1,55.8,0,0,0,1
+verse130,21,L2,2,2,2.0,verse130,test secret,1,55.8,0,0,0,1
+verse130,22,L3,2,0,0.0,verse130,test secret,1,55.8,0,0,0,1
+verse130,23,L4,2,0,0.0,verse130,test secret,1,55.8,0,0,0,1
+verse130,24,L5,2,0,0.0,verse130,test secret,1,55.8,0,0,0,1
+verse131,17,T10,1,0,0.0,verse131,test secret,4,70.6,0,1,1,1
+verse131,18,T11,1,0,0.0,verse131,test secret,4,70.6,0,1,1,1
+verse131,19,T12,1,1,1.0,verse131,test secret,4,70.6,0,1,1,1
+verse131,20,L1,2,2,3.0,verse131,test secret,4,70.6,0,1,1,1
+verse131,21,L2,2,0,0.0,verse131,test secret,4,70.6,0,1,1,1
+verse131,22,L3,2,0,0.0,verse131,test secret,4,70.6,0,1,1,1
+verse131,23,L4,2,0,0.0,verse131,test secret,4,70.6,0,1,1,1
+verse131,24,L5,2,0,0.0,verse131,test secret,4,70.6,0,1,1,1
+verse131,25,L6,2,0,0.0,verse131,test secret,4,70.6,0,1,1,1
+verse133,16,T9,1,0,0.0,verse133,training,3,67.0,0,0,1,1
+verse133,17,T10,1,0,0.0,verse133,training,3,67.0,0,0,1,1
+verse133,18,T11,1,1,1.0,verse133,training,3,67.0,0,0,1,1
+verse133,19,T12,1,0,0.0,verse133,training,3,67.0,0,0,1,1
+verse133,20,L1,2,0,0.0,verse133,training,3,67.0,0,0,1,1
+verse133,21,L2,2,0,0.0,verse133,training,3,67.0,0,0,1,1
+verse133,22,L3,2,0,0.0,verse133,training,3,67.0,0,0,1,1
+verse133,23,L4,2,0,0.0,verse133,training,3,67.0,0,0,1,1
+verse133,24,L5,2,0,0.0,verse133,training,3,67.0,0,0,1,1
+verse134,19,T12,1,0,0.0,verse134,training,1,67.1,0,0,1,1
+verse134,20,L1,2,0,0.0,verse134,training,1,67.1,0,0,1,1
+verse134,21,L2,2,0,0.0,verse134,training,1,67.1,0,0,1,1
+verse134,22,L3,2,0,0.0,verse134,training,1,67.1,0,0,1,1
+verse134,23,L4,2,0,0.0,verse134,training,1,67.1,0,0,1,1
+verse134,24,L5,2,0,0.0,verse134,training,1,67.1,0,0,1,1
+verse135,8,T1,0,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,9,T2,0,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,10,T3,0,1,2.0,verse135,training,2,70.2,0,0,1,1
+verse135,11,T4,0,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,12,T5,0,1,1.0,verse135,training,2,70.2,0,0,1,1
+verse135,13,T6,0,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,14,T7,1,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,15,T8,1,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,16,T9,1,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,17,T10,1,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,18,T11,1,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,19,T12,1,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,20,L1,2,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,21,L2,2,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,22,L3,2,2,2.0,verse135,training,2,70.2,0,0,1,1
+verse135,23,L4,2,0,0.0,verse135,training,2,70.2,0,0,1,1
+verse135,24,L5,2,2,3.0,verse135,training,2,70.2,0,0,1,1
+verse137,19,T12,1,0,0.0,verse137,training,1,71.7,0,0,1,1
+verse137,20,L1,2,0,0.0,verse137,training,1,71.7,0,0,1,1
+verse137,21,L2,2,0,0.0,verse137,training,1,71.7,0,0,1,1
+verse137,22,L3,2,0,0.0,verse137,training,1,71.7,0,0,1,1
+verse137,24,L5,2,3,3.0,verse137,training,1,71.7,0,0,1,1
+verse138,16,T9,1,0,0.0,verse138,test secret,2,58.8,1,0,0,1
+verse138,17,T10,1,0,0.0,verse138,test secret,2,58.8,1,0,0,1
+verse138,18,T11,1,0,0.0,verse138,test secret,2,58.8,1,0,0,1
+verse138,19,T12,1,0,0.0,verse138,test secret,2,58.8,1,0,0,1
+verse138,20,L1,2,0,0.0,verse138,test secret,2,58.8,1,0,0,1
+verse138,21,L2,2,0,0.0,verse138,test secret,2,58.8,1,0,0,1
+verse138,22,L3,2,0,0.0,verse138,test secret,2,58.8,1,0,0,1
+verse138,23,L4,2,0,0.0,verse138,test secret,2,58.8,1,0,0,1
+verse138,24,L5,2,0,0.0,verse138,test secret,2,58.8,1,0,0,1
+verse139,20,L1,2,0,0.0,verse139,training,4,78.7,0,1,1,1
+verse139,21,L2,2,0,0.0,verse139,training,4,78.7,0,1,1,1
+verse139,22,L3,2,0,0.0,verse139,training,4,78.7,0,1,1,1
+verse139,23,L4,2,0,0.0,verse139,training,4,78.7,0,1,1,1
+verse139,24,L5,2,2,2.0,verse139,training,4,78.7,0,1,1,1
+verse141,8,T1,0,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,9,T2,0,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,10,T3,0,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,11,T4,0,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,12,T5,0,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,13,T6,0,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,14,T7,1,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,15,T8,1,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,16,T9,1,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,17,T10,1,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,18,T11,1,2,2.0,verse141,training,4,62.6,0,1,0,1
+verse141,19,T12,1,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,20,L1,2,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,21,L2,2,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,22,L3,2,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,23,L4,2,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse141,24,L5,2,0,0.0,verse141,training,4,62.6,0,1,0,1
+verse143,20,L1,2,0,0.0,verse143,test secret,1,84.5,0,0,1,1
+verse143,21,L2,2,2,1.0,verse143,test secret,1,84.5,0,0,1,1
+verse143,22,L3,2,0,0.0,verse143,test secret,1,84.5,0,0,1,1
+verse143,23,L4,2,0,0.0,verse143,test secret,1,84.5,0,0,1,1
+verse143,24,L5,2,0,0.0,verse143,test secret,1,84.5,0,0,1,1
+verse144,16,T9,1,0,0.0,verse144,test secret,1,75.4,1,0,1,1
+verse144,17,T10,1,0,0.0,verse144,test secret,1,75.4,1,0,1,1
+verse144,21,L2,2,3,3.0,verse144,test secret,1,75.4,1,0,1,1
+verse144,22,L3,2,2,3.0,verse144,test secret,1,75.4,1,0,1,1
+verse145,8,T1,0,1,2.0,verse145,training,2,60.7,0,0,0,1
+verse145,9,T2,0,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,10,T3,0,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,11,T4,0,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,12,T5,0,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,13,T6,0,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,14,T7,1,1,1.0,verse145,training,2,60.7,0,0,0,1
+verse145,15,T8,1,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,16,T9,1,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,17,T10,1,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,18,T11,1,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,19,T12,1,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,20,L1,2,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,21,L2,2,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,22,L3,2,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,23,L4,2,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse145,24,L5,2,0,0.0,verse145,training,2,60.7,0,0,0,1
+verse146,22,L3,2,0,0.0,verse146,training,1,70.2,0,0,1,1
+verse146,23,L4,2,0,0.0,verse146,training,1,70.2,0,0,1,1
+verse147,20,L1,2,1,1.0,verse147,test secret,1,61.4,1,0,0,1
+verse147,21,L2,2,0,0.0,verse147,test secret,1,61.4,1,0,0,1
+verse147,22,L3,2,2,1.0,verse147,test secret,1,61.4,1,0,0,1
+verse147,23,L4,2,0,0.0,verse147,test secret,1,61.4,1,0,0,1
+verse147,24,L5,2,0,0.0,verse147,test secret,1,61.4,1,0,0,1
+verse149,17,T10,1,0,0.0,verse149,test secret,1,88.9,0,0,1,1
+verse149,18,T11,1,0,0.0,verse149,test secret,1,88.9,0,0,1,1
+verse149,19,T12,1,3,3.0,verse149,test secret,1,88.9,0,0,1,1
+verse149,20,L1,2,2,2.0,verse149,test secret,1,88.9,0,0,1,1
+verse149,21,L2,2,1,2.0,verse149,test secret,1,88.9,0,0,1,1
+verse149,22,L3,2,2,2.0,verse149,test secret,1,88.9,0,0,1,1
+verse149,23,L4,2,2,2.0,verse149,test secret,1,88.9,0,0,1,1
+verse149,24,L5,2,0,0.0,verse149,test secret,1,88.9,0,0,1,1
+verse150,16,T9,1,0,0.0,verse150,validation public,1,76.3,1,0,1,1
+verse150,17,T10,1,0,0.0,verse150,validation public,1,76.3,1,0,1,1
+verse150,18,T11,1,1,2.0,verse150,validation public,1,76.3,1,0,1,1
+verse150,20,L1,2,3,3.0,verse150,validation public,1,76.3,1,0,1,1
+verse150,21,L2,2,0,0.0,verse150,validation public,1,76.3,1,0,1,1
+verse151,9,T2,0,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,10,T3,0,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,11,T4,0,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,12,T5,0,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,13,T6,0,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,14,T7,1,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,15,T8,1,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,16,T9,1,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,17,T10,1,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,18,T11,1,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,19,T12,1,2,1.0,verse151,training,2,59.5,1,0,0,1
+verse151,20,L1,2,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,21,L2,2,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,22,L3,2,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,23,L4,2,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse151,24,L5,2,0,0.0,verse151,training,2,59.5,1,0,0,1
+verse152,19,T12,1,1,2.0,verse152,training,1,74.2,0,0,1,1
+verse152,20,L1,2,2,2.0,verse152,training,1,74.2,0,0,1,1
+verse152,21,L2,2,1,2.0,verse152,training,1,74.2,0,0,1,1
+verse152,22,L3,2,1,2.0,verse152,training,1,74.2,0,0,1,1
+verse152,23,L4,2,1,1.0,verse152,training,1,74.2,0,0,1,1
+verse152,24,L5,2,0,0.0,verse152,training,1,74.2,0,0,1,1
+verse153,16,T9,1,1,2.0,verse153,validation public,4,75.4,0,1,1,1
+verse153,17,T10,1,2,2.0,verse153,validation public,4,75.4,0,1,1,1
+verse153,18,T11,1,2,2.0,verse153,validation public,4,75.4,0,1,1,1
+verse153,19,T12,1,1,2.0,verse153,validation public,4,75.4,0,1,1,1
+verse153,20,L1,2,3,1.0,verse153,validation public,4,75.4,0,1,1,1
+verse153,21,L2,2,1,2.0,verse153,validation public,4,75.4,0,1,1,1
+verse153,22,L3,2,1,2.0,verse153,validation public,4,75.4,0,1,1,1
+verse153,23,L4,2,2,2.0,verse153,validation public,4,75.4,0,1,1,1
+verse153,24,L5,2,0,0.0,verse153,validation public,4,75.4,0,1,1,1
+verse154,16,T9,1,0,0.0,verse154,test secret,3,56.3,1,0,0,1
+verse154,17,T10,1,0,0.0,verse154,test secret,3,56.3,1,0,0,1
+verse154,18,T11,1,0,0.0,verse154,test secret,3,56.3,1,0,0,1
+verse154,19,T12,1,0,0.0,verse154,test secret,3,56.3,1,0,0,1
+verse154,20,L1,2,0,0.0,verse154,test secret,3,56.3,1,0,0,1
+verse154,21,L2,2,0,0.0,verse154,test secret,3,56.3,1,0,0,1
+verse154,22,L3,2,0,0.0,verse154,test secret,3,56.3,1,0,0,1
+verse154,23,L4,2,0,0.0,verse154,test secret,3,56.3,1,0,0,1
+verse154,24,L5,2,0,0.0,verse154,test secret,3,56.3,1,0,0,1
+verse155,10,T3,0,0,0.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,11,T4,0,0,0.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,12,T5,0,0,0.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,13,T6,0,0,0.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,14,T7,1,3,1.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,15,T8,1,0,0.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,16,T9,1,3,1.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,17,T10,1,0,0.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,18,T11,1,0,0.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,19,T12,1,0,0.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,20,L1,2,2,2.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,21,L2,2,2,1.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,22,L3,2,3,2.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,23,L4,2,0,0.0,verse400,validation public,1,60.9,-1,0,0,1
+verse155,24,L5,2,0,0.0,verse400,validation public,1,60.9,-1,0,0,1
+verse201,8,T1,0,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse201,9,T2,0,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse202,8,T1,0,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse207,8,T1,0,0,0.0,verse207,training,1,90.56,0,0,1,1
+verse208,8,T1,0,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse208,9,T2,0,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse209,8,T1,0,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse209,9,T2,0,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse212,8,T1,0,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse212,9,T2,0,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse214,8,T1,0,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse214,9,T2,0,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse221,8,T1,0,0,0.0,verse221,validation public,3,76.47,1,0,1,1
+verse221,9,T2,0,0,0.0,verse221,validation public,3,76.47,1,0,1,1
+verse223,8,T1,0,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse225,8,T1,0,0,0.0,verse225,validation public,3,59.9,0,0,0,1
+verse225,9,T2,0,0,0.0,verse225,validation public,3,59.9,0,0,0,1
+verse226,8,T1,0,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse226,9,T2,0,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse227,8,T1,0,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse230,8,T1,0,0,0.0,verse230,validation public,3,78.95,0,0,1,1
+verse230,9,T2,0,0,0.0,verse230,validation public,3,78.95,0,0,1,1
+verse232,8,T1,0,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse235,8,T1,0,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse235,9,T2,0,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse236,8,T1,0,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,9,T2,0,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,10,T3,0,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,11,T4,0,1,2.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,12,T5,0,1,2.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,13,T6,0,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,14,T7,1,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,15,T8,1,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,16,T9,1,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,17,T10,1,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,18,T11,1,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,19,T12,1,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,20,L1,2,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,21,L2,2,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,22,L3,2,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,23,L4,2,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse236,24,L5,2,0,0.0,verse236,test secret,3,88.16,1,0,1,1
+verse239,8,T1,0,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse239,9,T2,0,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse239,10,T3,0,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse239,11,T4,0,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse242,8,T1,0,0,0.0,verse242,validation public,5,68.59,1,1,1,1
+verse243,8,T1,0,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse251,8,T1,0,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,9,T2,0,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,10,T3,0,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,11,T4,0,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,12,T5,0,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,13,T6,0,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,14,T7,1,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,15,T8,1,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,16,T9,1,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,17,T10,1,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,18,T11,1,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,19,T12,1,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,20,L1,2,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,21,L2,2,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,22,L3,2,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,23,L4,2,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse251,24,L5,2,0,0.0,verse402,training,4,35.18,-1,1,0,1
+verse252,8,T1,0,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,9,T2,0,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,10,T3,0,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,11,T4,0,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,12,T5,0,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,13,T6,0,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,14,T7,1,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,15,T8,1,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,16,T9,1,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,17,T10,1,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,18,T11,1,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,19,T12,1,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,20,L1,2,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,21,L2,2,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,22,L3,2,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse252,23,L4,2,0,0.0,verse252,validation public,4,36.13,1,1,0,1
+verse253,10,T3,0,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,11,T4,0,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,12,T5,0,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,13,T6,0,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,14,T7,1,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,15,T8,1,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,16,T9,1,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,17,T10,1,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,18,T11,1,1,1.0,verse401,training,1,58.61,-1,0,0,1
+verse253,19,T12,1,1,1.0,verse401,training,1,58.61,-1,0,0,1
+verse253,20,L1,2,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,21,L2,2,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,22,L3,2,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,23,L4,2,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse253,24,L5,2,0,0.0,verse401,training,1,58.61,-1,0,0,1
+verse254,8,T1,0,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,9,T2,0,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,10,T3,0,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,11,T4,0,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,12,T5,0,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,13,T6,0,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,14,T7,1,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,15,T8,1,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,16,T9,1,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,17,T10,1,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,18,T11,1,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,19,T12,1,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,20,L1,2,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,21,L2,2,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,22,L3,2,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,23,L4,2,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse254,24,L5,2,0,0.0,verse254,training,4,27.44,1,1,0,1
+verse255,8,T1,0,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,9,T2,0,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,10,T3,0,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,11,T4,0,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,12,T5,0,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,13,T6,0,1,1.0,verse403,training,5,53.63,-1,1,0,1
+verse255,14,T7,1,1,1.0,verse403,training,5,53.63,-1,1,0,1
+verse255,15,T8,1,1,1.0,verse403,training,5,53.63,-1,1,0,1
+verse255,16,T9,1,1,1.0,verse403,training,5,53.63,-1,1,0,1
+verse255,17,T10,1,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,18,T11,1,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,19,T12,1,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,20,L1,2,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,21,L2,2,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,22,L3,2,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,23,L4,2,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,24,L5,2,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse255,25,L6,2,0,0.0,verse403,training,5,53.63,-1,1,0,1
+verse256,8,T1,0,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,9,T2,0,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,10,T3,0,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,11,T4,0,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,12,T5,0,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,13,T6,0,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,14,T7,1,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,15,T8,1,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,16,T9,1,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,17,T10,1,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,18,T11,1,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,19,T12,1,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,20,L1,2,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,21,L2,2,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,22,L3,2,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,23,L4,2,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse256,24,L5,2,0,0.0,verse404,validation public,4,59.07,-1,1,0,1
+verse257,17,T10,1,0,0.0,verse257,training,4,46.56,1,1,0,1
+verse257,18,T11,1,0,0.0,verse257,training,4,46.56,1,1,0,1
+verse257,19,T12,1,0,0.0,verse257,training,4,46.56,1,1,0,1
+verse257,20,L1,2,0,0.0,verse257,training,4,46.56,1,1,0,1
+verse257,21,L2,2,0,0.0,verse257,training,4,46.56,1,1,0,1
+verse257,22,L3,2,0,0.0,verse257,training,4,46.56,1,1,0,1
+verse257,23,L4,2,0,0.0,verse257,training,4,46.56,1,1,0,1
+verse257,24,L5,2,0,0.0,verse257,training,4,46.56,1,1,0,1
+verse258,8,T1,0,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse258,9,T2,0,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse258,10,T3,0,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse258,11,T4,0,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse258,12,T5,0,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse258,13,T6,0,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse258,14,T7,1,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse258,15,T8,1,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse258,16,T9,1,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse258,17,T10,1,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse258,18,T11,1,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse258,19,T12,1,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse259,20,L1,2,1,1.0,verse405,training,4,41.72,-1,1,0,1
+verse259,21,L2,2,2,1.0,verse405,training,4,41.72,-1,1,0,1
+verse259,22,L3,2,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse259,23,L4,2,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse259,24,L5,2,0,0.0,verse405,training,4,41.72,-1,1,0,1
+verse260,9,T2,0,1,1.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,10,T3,0,1,1.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,11,T4,0,0,0.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,12,T5,0,0,0.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,13,T6,0,0,0.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,14,T7,1,0,0.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,15,T8,1,0,0.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,16,T9,1,1,1.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,17,T10,1,0,0.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,18,T11,1,1,2.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,19,T12,1,0,0.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,20,L1,2,0,0.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,21,L2,2,1,2.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,22,L3,2,0,0.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,23,L4,2,0,0.0,verse260,test secret,4,58.06,0,1,0,1
+verse260,24,L5,2,0,0.0,verse260,test secret,4,58.06,0,1,0,1
+verse261,8,T1,0,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,9,T2,0,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,10,T3,0,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,11,T4,0,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,12,T5,0,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,13,T6,0,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,14,T7,1,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,15,T8,1,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,16,T9,1,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,17,T10,1,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,18,T11,1,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,19,T12,1,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,20,L1,2,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,21,L2,2,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,22,L3,2,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,23,L4,2,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,24,L5,2,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse261,25,L6,2,0,0.0,verse406,training,4,40.69,-1,1,0,1
+verse262,8,T1,0,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,9,T2,0,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,10,T3,0,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,11,T4,0,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,12,T5,0,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,13,T6,0,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,14,T7,1,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,15,T8,1,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,16,T9,1,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,17,T10,1,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,18,T11,1,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,19,T12,1,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,20,L1,2,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,21,L2,2,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,22,L3,2,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,23,L4,2,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse262,24,L5,2,0,0.0,verse407,training,4,18.89,-1,1,0,1
+verse264,8,T1,0,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,9,T2,0,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,10,T3,0,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,11,T4,0,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,12,T5,0,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,13,T6,0,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,14,T7,1,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,15,T8,1,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,16,T9,1,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,17,T10,1,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,18,T11,1,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,19,T12,1,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,20,L1,2,3,1.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,21,L2,2,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,22,L3,2,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,23,L4,2,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse264,24,L5,2,0,0.0,verse264,validation public,3,29.34,0,0,0,1
+verse265,8,T1,0,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,9,T2,0,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,10,T3,0,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,11,T4,0,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,12,T5,0,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,13,T6,0,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,14,T7,1,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,15,T8,1,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,16,T9,1,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,17,T10,1,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,18,T11,1,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,19,T12,1,2,1.0,verse408,training,2,73.99,-1,0,1,1
+verse265,20,L1,2,3,3.0,verse408,training,2,73.99,-1,0,1,1
+verse265,21,L2,2,1,2.0,verse408,training,2,73.99,-1,0,1,1
+verse265,22,L3,2,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse265,23,L4,2,2,2.0,verse408,training,2,73.99,-1,0,1,1
+verse265,24,L5,2,0,0.0,verse408,training,2,73.99,-1,0,1,1
+verse266,8,T1,0,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse266,9,T2,0,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse266,10,T3,0,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse266,11,T4,0,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse266,12,T5,0,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse266,13,T6,0,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse266,14,T7,1,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse266,15,T8,1,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse266,16,T9,1,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse266,17,T10,1,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse266,18,T11,1,0,0.0,verse409,training,3,86.99,-1,0,1,1
+verse266,19,T12,1,2,1.0,verse409,training,3,86.99,-1,0,1,1
+verse266,20,L1,2,2,1.0,verse409,training,3,86.99,-1,0,1,1
+verse266,21,L2,2,3,2.0,verse409,training,3,86.99,-1,0,1,1
+verse266,22,L3,2,3,2.0,verse409,training,3,86.99,-1,0,1,1
+verse266,23,L4,2,3,3.0,verse409,training,3,86.99,-1,0,1,1
+verse266,24,L5,2,1,2.0,verse409,training,3,86.99,-1,0,1,1
+verse267,8,T1,0,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,9,T2,0,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,10,T3,0,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,11,T4,0,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,12,T5,0,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,13,T6,0,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,14,T7,1,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,15,T8,1,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,16,T9,1,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,17,T10,1,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,18,T11,1,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,19,T12,1,1,1.0,verse410,training,2,64.0,-1,0,0,1
+verse267,20,L1,2,1,1.0,verse410,training,2,64.0,-1,0,0,1
+verse267,21,L2,2,2,1.0,verse410,training,2,64.0,-1,0,0,1
+verse267,22,L3,2,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,23,L4,2,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse267,24,L5,2,0,0.0,verse410,training,2,64.0,-1,0,0,1
+verse269,9,T2,0,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,10,T3,0,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,11,T4,0,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,12,T5,0,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,13,T6,0,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,14,T7,1,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,15,T8,1,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,16,T9,1,1,2.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,17,T10,1,1,2.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,18,T11,1,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,19,T12,1,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,20,L1,2,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,21,L2,2,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,22,L3,2,1,2.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,23,L4,2,1,2.0,verse269,validation public,2,41.28,0,0,0,1
+verse269,24,L5,2,0,0.0,verse269,validation public,2,41.28,0,0,0,1
+verse270,8,T1,0,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,9,T2,0,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,10,T3,0,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,11,T4,0,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,12,T5,0,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,13,T6,0,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,14,T7,1,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,15,T8,1,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,16,T9,1,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,17,T10,1,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,18,T11,1,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,19,T12,1,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,20,L1,2,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,21,L2,2,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,22,L3,2,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,23,L4,2,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse270,24,L5,2,0,0.0,verse411,training,3,61.43,-1,0,0,1
+verse271,8,T1,0,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,9,T2,0,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,10,T3,0,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,11,T4,0,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,12,T5,0,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,13,T6,0,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,14,T7,1,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,15,T8,1,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,16,T9,1,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,17,T10,1,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,18,T11,1,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,19,T12,1,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,20,L1,2,2,1.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,21,L2,2,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,22,L3,2,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,23,L4,2,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse271,24,L5,2,0,0.0,verse271,test secret,3,49.65,1,0,0,1
+verse272,8,T1,0,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,9,T2,0,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,10,T3,0,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,11,T4,0,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,12,T5,0,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,13,T6,0,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,14,T7,1,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,15,T8,1,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,16,T9,1,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,17,T10,1,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,18,T11,1,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,19,T12,1,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,20,L1,2,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,21,L2,2,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,22,L3,2,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,23,L4,2,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse272,24,L5,2,0,0.0,verse413,training,2,23.04,-1,0,0,1
+verse273,8,T1,0,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,9,T2,0,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,10,T3,0,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,11,T4,0,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,12,T5,0,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,13,T6,0,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,14,T7,1,1,2.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,15,T8,1,1,2.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,16,T9,1,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,17,T10,1,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,18,T11,1,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,19,T12,1,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,20,L1,2,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,21,L2,2,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,22,L3,2,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,23,L4,2,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse273,24,L5,2,0,0.0,verse414,test secret,5,38.44,-1,1,0,1
+verse275,8,T1,0,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,9,T2,0,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,10,T3,0,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,11,T4,0,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,12,T5,0,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,13,T6,0,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,14,T7,1,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,15,T8,1,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,16,T9,1,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,17,T10,1,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,18,T11,1,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,19,T12,1,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,20,L1,2,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,21,L2,2,1,1.0,verse415,training,4,34.84,-1,1,0,1
+verse275,22,L3,2,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,23,L4,2,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse275,24,L5,2,0,0.0,verse415,training,4,34.84,-1,1,0,1
+verse276,8,T1,0,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,9,T2,0,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,10,T3,0,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,11,T4,0,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,12,T5,0,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,13,T6,0,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,14,T7,1,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,15,T8,1,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,16,T9,1,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,17,T10,1,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,18,T11,1,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,19,T12,1,1,1.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,20,L1,2,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,21,L2,2,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,22,L3,2,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,23,L4,2,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse276,24,L5,2,0,0.0,verse276,validation public,5,74.27,0,1,1,1
+verse277,8,T1,0,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,9,T2,0,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,10,T3,0,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,11,T4,0,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,12,T5,0,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,13,T6,0,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,14,T7,1,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,15,T8,1,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,16,T9,1,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,17,T10,1,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,18,T11,1,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,19,T12,1,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse277,20,L1,2,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse278,18,T11,1,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse278,19,T12,1,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse278,20,L1,2,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse278,21,L2,2,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse278,22,L3,2,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse278,23,L4,2,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse278,24,L5,2,0,0.0,verse417,test secret,4,26.53,-1,1,0,1
+verse279,8,T1,0,1,2.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,9,T2,0,1,2.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,10,T3,0,1,2.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,11,T4,0,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,12,T5,0,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,13,T6,0,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,14,T7,1,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,15,T8,1,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,16,T9,1,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,17,T10,1,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,18,T11,1,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,19,T12,1,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,20,L1,2,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,21,L2,2,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,22,L3,2,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,23,L4,2,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse279,24,L5,2,0,0.0,verse416,test secret,4,52.63,-1,1,0,1
+verse290,8,T1,0,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,9,T2,0,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,10,T3,0,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,11,T4,0,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,12,T5,0,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,13,T6,0,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,14,T7,1,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,15,T8,1,1,2.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,16,T9,1,1,1.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,17,T10,1,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,18,T11,1,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,19,T12,1,2,1.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,20,L1,2,1,1.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,21,L2,2,2,1.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,22,L3,2,1,2.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,23,L4,2,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse290,24,L5,2,0,0.0,verse412,validation public,2,46.45,-1,0,0,1
+verse500,17,T10,1,-1,,verse500,none,-1,35.0,1,-1,0,0
+verse500,18,T11,1,-1,,verse500,none,-1,35.0,1,-1,0,0
+verse500,19,T12,1,-1,,verse500,none,-1,35.0,1,-1,0,0
+verse500,20,L1,2,-1,,verse500,none,-1,35.0,1,-1,0,0
+verse500,21,L2,2,-1,,verse500,none,-1,35.0,1,-1,0,0
+verse500,22,L3,2,-1,,verse500,none,-1,35.0,1,-1,0,0
+verse500,23,L4,2,-1,,verse500,none,-1,35.0,1,-1,0,0
+verse500,24,L5,2,-1,,verse500,none,-1,35.0,1,-1,0,0
+verse503,18,T11,1,-1,,verse503,none,-1,30.0,1,-1,0,0
+verse503,19,T12,1,-1,,verse503,none,-1,30.0,1,-1,0,0
+verse503,20,L1,2,-1,,verse503,none,-1,30.0,1,-1,0,0
+verse503,21,L2,2,-1,,verse503,none,-1,30.0,1,-1,0,0
+verse503,22,L3,2,-1,,verse503,none,-1,30.0,1,-1,0,0
+verse503,23,L4,2,-1,,verse503,none,-1,30.0,1,-1,0,0
+verse504,18,T11,1,-1,,verse504,none,-1,54.0,1,-1,0,0
+verse504,19,T12,1,-1,,verse504,none,-1,54.0,1,-1,0,0
+verse504,20,L1,2,-1,,verse504,none,-1,54.0,1,-1,0,0
+verse504,21,L2,2,-1,,verse504,none,-1,54.0,1,-1,0,0
+verse504,22,L3,2,-1,,verse504,none,-1,54.0,1,-1,0,0
+verse504,23,L4,2,-1,,verse504,none,-1,54.0,1,-1,0,0
+verse504,24,L5,2,-1,,verse504,none,-1,54.0,1,-1,0,0
+verse506,8,T1,0,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,9,T2,0,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,10,T3,0,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,11,T4,0,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,12,T5,0,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,13,T6,0,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,14,T7,1,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,15,T8,1,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,16,T9,1,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,17,T10,1,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,18,T11,1,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,19,T12,1,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,20,L1,2,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,21,L2,2,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,22,L3,2,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,23,L4,2,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,24,L5,2,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse506,25,L6,2,-1,,verse506,none,-1,55.0,1,-1,0,0
+verse507,16,T9,1,-1,,verse507,none,-1,69.0,0,-1,1,0
+verse507,17,T10,1,-1,,verse507,none,-1,69.0,0,-1,1,0
+verse507,18,T11,1,-1,,verse507,none,-1,69.0,0,-1,1,0
+verse507,19,T12,1,-1,,verse507,none,-1,69.0,0,-1,1,0
+verse507,20,L1,2,-1,,verse507,none,-1,69.0,0,-1,1,0
+verse507,21,L2,2,-1,,verse507,none,-1,69.0,0,-1,1,0
+verse507,22,L3,2,-1,,verse507,none,-1,69.0,0,-1,1,0
+verse507,23,L4,2,-1,,verse507,none,-1,69.0,0,-1,1,0
+verse507,24,L5,2,-1,,verse507,none,-1,69.0,0,-1,1,0
+verse510,8,T1,0,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,9,T2,0,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,10,T3,0,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,11,T4,0,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,12,T5,0,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,13,T6,0,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,14,T7,1,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,15,T8,1,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,16,T9,1,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,17,T10,1,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,18,T11,1,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,19,T12,1,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,20,L1,2,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,21,L2,2,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,22,L3,2,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,23,L4,2,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse510,24,L5,2,-1,,verse510,none,-1,53.0,0,-1,0,0
+verse514,8,T1,0,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,9,T2,0,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,10,T3,0,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,11,T4,0,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,12,T5,0,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,13,T6,0,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,14,T7,1,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,15,T8,1,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,16,T9,1,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,17,T10,1,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,18,T11,1,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,19,T12,1,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,20,L1,2,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,21,L2,2,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,22,L3,2,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,23,L4,2,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse514,24,L5,2,-1,,verse514,none,-1,57.0,0,-1,0,0
+verse518,8,T1,0,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,9,T2,0,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,10,T3,0,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,11,T4,0,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,12,T5,0,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,13,T6,0,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,14,T7,1,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,15,T8,1,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,16,T9,1,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,17,T10,1,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,18,T11,1,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,19,T12,1,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,20,L1,2,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,21,L2,2,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,22,L3,2,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,23,L4,2,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse518,24,L5,2,-1,,verse518,none,-1,74.0,1,-1,1,0
+verse519,9,T2,0,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,10,T3,0,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,11,T4,0,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,12,T5,0,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,13,T6,0,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,14,T7,1,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,15,T8,1,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,16,T9,1,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,17,T10,1,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,18,T11,1,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,19,T12,1,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,20,L1,2,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,21,L2,2,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,22,L3,2,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,23,L4,2,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,24,L5,2,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse519,25,L6,2,-1,,verse519,none,-1,71.0,1,-1,1,0
+verse521,8,T1,0,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,9,T2,0,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,10,T3,0,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,11,T4,0,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,12,T5,0,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,13,T6,0,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,14,T7,1,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,15,T8,1,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,16,T9,1,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,17,T10,1,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,18,T11,1,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,19,T12,1,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,20,L1,2,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,21,L2,2,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,22,L3,2,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,23,L4,2,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse521,24,L5,2,-1,,verse521,none,-1,35.0,0,-1,0,0
+verse525,20,L1,2,-1,,verse525,none,-1,81.0,1,-1,1,0
+verse525,21,L2,2,-1,,verse525,none,-1,81.0,1,-1,1,0
+verse525,22,L3,2,-1,,verse525,none,-1,81.0,1,-1,1,0
+verse525,23,L4,2,-1,,verse525,none,-1,81.0,1,-1,1,0
+verse525,24,L5,2,-1,,verse525,none,-1,81.0,1,-1,1,0
+verse525,25,L6,2,-1,,verse525,none,-1,81.0,1,-1,1,0
+verse527,15,T8,1,-1,,verse527,none,-1,69.0,1,-1,1,0
+verse527,16,T9,1,-1,,verse527,none,-1,69.0,1,-1,1,0
+verse527,17,T10,1,-1,,verse527,none,-1,69.0,1,-1,1,0
+verse527,18,T11,1,-1,,verse527,none,-1,69.0,1,-1,1,0
+verse527,19,T12,1,-1,,verse527,none,-1,69.0,1,-1,1,0
+verse527,20,L1,2,-1,,verse527,none,-1,69.0,1,-1,1,0
+verse527,21,L2,2,-1,,verse527,none,-1,69.0,1,-1,1,0
+verse527,22,L3,2,-1,,verse527,none,-1,69.0,1,-1,1,0
+verse527,23,L4,2,-1,,verse527,none,-1,69.0,1,-1,1,0
+verse527,24,L5,2,-1,,verse527,none,-1,69.0,1,-1,1,0
+verse532,17,T10,1,-1,,verse532,none,-1,23.0,1,-1,0,0
+verse532,18,T11,1,-1,,verse532,none,-1,23.0,1,-1,0,0
+verse532,19,T12,1,-1,,verse532,none,-1,23.0,1,-1,0,0
+verse532,20,L1,2,-1,,verse532,none,-1,23.0,1,-1,0,0
+verse532,21,L2,2,-1,,verse532,none,-1,23.0,1,-1,0,0
+verse532,22,L3,2,-1,,verse532,none,-1,23.0,1,-1,0,0
+verse532,23,L4,2,-1,,verse532,none,-1,23.0,1,-1,0,0
+verse532,24,L5,2,-1,,verse532,none,-1,23.0,1,-1,0,0
+verse532,25,L6,2,-1,,verse532,none,-1,23.0,1,-1,0,0
+verse533,9,T2,0,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,10,T3,0,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,11,T4,0,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,12,T5,0,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,13,T6,0,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,14,T7,1,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,15,T8,1,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,16,T9,1,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,17,T10,1,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,18,T11,1,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,19,T12,1,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,20,L1,2,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,21,L2,2,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,22,L3,2,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,23,L4,2,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse533,24,L5,2,-1,,verse533,none,-1,41.0,1,-1,0,0
+verse534,17,T10,1,-1,,verse534,none,-1,75.0,1,-1,1,0
+verse534,18,T11,1,-1,,verse534,none,-1,75.0,1,-1,1,0
+verse534,19,T12,1,-1,,verse534,none,-1,75.0,1,-1,1,0
+verse534,20,L1,2,-1,,verse534,none,-1,75.0,1,-1,1,0
+verse534,21,L2,2,-1,,verse534,none,-1,75.0,1,-1,1,0
+verse534,22,L3,2,-1,,verse534,none,-1,75.0,1,-1,1,0
+verse534,23,L4,2,-1,,verse534,none,-1,75.0,1,-1,1,0
+verse534,24,L5,2,-1,,verse534,none,-1,75.0,1,-1,1,0
+verse535,16,T9,1,-1,,verse535,none,-1,78.0,1,-1,1,0
+verse535,17,T10,1,-1,,verse535,none,-1,78.0,1,-1,1,0
+verse535,18,T11,1,-1,,verse535,none,-1,78.0,1,-1,1,0
+verse535,19,T12,1,-1,,verse535,none,-1,78.0,1,-1,1,0
+verse535,20,L1,2,-1,,verse535,none,-1,78.0,1,-1,1,0
+verse535,21,L2,2,-1,,verse535,none,-1,78.0,1,-1,1,0
+verse535,22,L3,2,-1,,verse535,none,-1,78.0,1,-1,1,0
+verse535,23,L4,2,-1,,verse535,none,-1,78.0,1,-1,1,0
+verse535,24,L5,2,-1,,verse535,none,-1,78.0,1,-1,1,0
+verse536,14,T7,1,-1,,verse536,none,-1,56.0,1,-1,0,0
+verse536,15,T8,1,-1,,verse536,none,-1,56.0,1,-1,0,0
+verse536,16,T9,1,-1,,verse536,none,-1,56.0,1,-1,0,0
+verse536,17,T10,1,-1,,verse536,none,-1,56.0,1,-1,0,0
+verse536,18,T11,1,-1,,verse536,none,-1,56.0,1,-1,0,0
+verse536,19,T12,1,-1,,verse536,none,-1,56.0,1,-1,0,0
+verse536,20,L1,2,-1,,verse536,none,-1,56.0,1,-1,0,0
+verse536,21,L2,2,-1,,verse536,none,-1,56.0,1,-1,0,0
+verse536,22,L3,2,-1,,verse536,none,-1,56.0,1,-1,0,0
+verse536,23,L4,2,-1,,verse536,none,-1,56.0,1,-1,0,0
+verse536,24,L5,2,-1,,verse536,none,-1,56.0,1,-1,0,0
+verse537,17,T10,1,-1,,verse537,none,-1,54.0,0,-1,0,0
+verse537,18,T11,1,-1,,verse537,none,-1,54.0,0,-1,0,0
+verse537,19,T12,1,-1,,verse537,none,-1,54.0,0,-1,0,0
+verse537,20,L1,2,-1,,verse537,none,-1,54.0,0,-1,0,0
+verse537,21,L2,2,-1,,verse537,none,-1,54.0,0,-1,0,0
+verse537,22,L3,2,-1,,verse537,none,-1,54.0,0,-1,0,0
+verse537,23,L4,2,-1,,verse537,none,-1,54.0,0,-1,0,0
+verse537,24,L5,2,-1,,verse537,none,-1,54.0,0,-1,0,0
+verse539,13,T6,0,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,14,T7,1,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,15,T8,1,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,16,T9,1,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,17,T10,1,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,18,T11,1,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,19,T12,1,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,20,L1,2,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,21,L2,2,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,22,L3,2,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,23,L4,2,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,24,L5,2,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse539,25,L6,2,-1,,verse539,none,-1,83.0,1,-1,1,0
+verse541,17,T10,1,-1,,verse541,none,-1,28.0,0,-1,0,0
+verse541,18,T11,1,-1,,verse541,none,-1,28.0,0,-1,0,0
+verse541,19,T12,1,-1,,verse541,none,-1,28.0,0,-1,0,0
+verse541,20,L1,2,-1,,verse541,none,-1,28.0,0,-1,0,0
+verse541,21,L2,2,-1,,verse541,none,-1,28.0,0,-1,0,0
+verse541,22,L3,2,-1,,verse541,none,-1,28.0,0,-1,0,0
+verse541,23,L4,2,-1,,verse541,none,-1,28.0,0,-1,0,0
+verse541,24,L5,2,-1,,verse541,none,-1,28.0,0,-1,0,0
+verse542,8,T1,0,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,9,T2,0,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,10,T3,0,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,11,T4,0,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,12,T5,0,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,13,T6,0,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,14,T7,1,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,15,T8,1,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,16,T9,1,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,17,T10,1,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,18,T11,1,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,19,T12,1,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,20,L1,2,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,21,L2,2,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,22,L3,2,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,23,L4,2,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,24,L5,2,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse542,25,L6,2,-1,,verse542,none,-1,77.0,0,-1,1,0
+verse544,9,T2,0,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse544,10,T3,0,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse544,11,T4,0,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse544,12,T5,0,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse544,13,T6,0,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse544,14,T7,1,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse544,15,T8,1,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse544,16,T9,1,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse544,17,T10,1,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse544,18,T11,1,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse544,20,L1,2,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse544,21,L2,2,-1,,verse544,none,-1,58.0,0,-1,0,0
+verse557,8,T1,0,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,9,T2,0,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,10,T3,0,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,11,T4,0,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,12,T5,0,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,13,T6,0,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,14,T7,1,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,15,T8,1,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,16,T9,1,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,17,T10,1,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,18,T11,1,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,19,T12,1,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,20,L1,2,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,21,L2,2,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,22,L3,2,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,23,L4,2,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse557,24,L5,2,-1,,verse557,none,-1,53.0,0,-1,0,0
+verse561,8,T1,0,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,9,T2,0,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,10,T3,0,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,11,T4,0,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,12,T5,0,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,13,T6,0,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,14,T7,1,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,15,T8,1,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,16,T9,1,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,17,T10,1,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,18,T11,1,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,19,T12,1,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,20,L1,2,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,21,L2,2,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,22,L3,2,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,23,L4,2,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse561,24,L5,2,-1,,verse561,none,-1,40.0,0,-1,0,0
+verse564,16,T9,1,-1,,verse564,none,-1,66.0,0,-1,1,0
+verse564,17,T10,1,-1,,verse564,none,-1,66.0,0,-1,1,0
+verse564,18,T11,1,-1,,verse564,none,-1,66.0,0,-1,1,0
+verse564,19,T12,1,-1,,verse564,none,-1,66.0,0,-1,1,0
+verse564,20,L1,2,-1,,verse564,none,-1,66.0,0,-1,1,0
+verse564,21,L2,2,-1,,verse564,none,-1,66.0,0,-1,1,0
+verse564,22,L3,2,-1,,verse564,none,-1,66.0,0,-1,1,0
+verse564,23,L4,2,-1,,verse564,none,-1,66.0,0,-1,1,0
+verse564,24,L5,2,-1,,verse564,none,-1,66.0,0,-1,1,0
+verse565,16,T9,1,-1,,verse565,none,-1,48.0,1,-1,0,0
+verse565,17,T10,1,-1,,verse565,none,-1,48.0,1,-1,0,0
+verse565,18,T11,1,-1,,verse565,none,-1,48.0,1,-1,0,0
+verse565,19,T12,1,-1,,verse565,none,-1,48.0,1,-1,0,0
+verse565,20,L1,2,-1,,verse565,none,-1,48.0,1,-1,0,0
+verse565,21,L2,2,-1,,verse565,none,-1,48.0,1,-1,0,0
+verse565,22,L3,2,-1,,verse565,none,-1,48.0,1,-1,0,0
+verse565,23,L4,2,-1,,verse565,none,-1,48.0,1,-1,0,0
+verse565,24,L5,2,-1,,verse565,none,-1,48.0,1,-1,0,0
+verse565,25,L6,2,-1,,verse565,none,-1,48.0,1,-1,0,0
+verse577,8,T1,0,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,9,T2,0,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,10,T3,0,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,11,T4,0,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,12,T5,0,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,13,T6,0,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,14,T7,1,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,15,T8,1,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,16,T9,1,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,17,T10,1,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,18,T11,1,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,19,T12,1,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,20,L1,2,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,21,L2,2,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,22,L3,2,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,23,L4,2,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,24,L5,2,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse577,25,L6,2,-1,,verse577,none,-1,57.0,1,-1,0,0
+verse581,8,T1,0,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,9,T2,0,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,10,T3,0,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,11,T4,0,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,12,T5,0,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,13,T6,0,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,14,T7,1,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,15,T8,1,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,16,T9,1,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,17,T10,1,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,18,T11,1,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,20,L1,2,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,21,L2,2,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,22,L3,2,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,23,L4,2,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse581,24,L5,2,-1,,verse581,none,-1,25.0,0,-1,0,0
+verse584,16,T9,1,-1,,verse584,none,-1,21.0,0,-1,0,0
+verse584,17,T10,1,-1,,verse584,none,-1,21.0,0,-1,0,0
+verse584,18,T11,1,-1,,verse584,none,-1,21.0,0,-1,0,0
+verse584,19,T12,1,-1,,verse584,none,-1,21.0,0,-1,0,0
+verse584,20,L1,2,-1,,verse584,none,-1,21.0,0,-1,0,0
+verse584,21,L2,2,-1,,verse584,none,-1,21.0,0,-1,0,0
+verse584,22,L3,2,-1,,verse584,none,-1,21.0,0,-1,0,0
+verse584,23,L4,2,-1,,verse584,none,-1,21.0,0,-1,0,0
+verse586,8,T1,0,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,9,T2,0,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,10,T3,0,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,11,T4,0,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,12,T5,0,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,13,T6,0,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,14,T7,1,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,15,T8,1,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,16,T9,1,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,17,T10,1,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,18,T11,1,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,19,T12,1,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,20,L1,2,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,21,L2,2,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,22,L3,2,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,23,L4,2,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,24,L5,2,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse586,25,L6,2,-1,,verse586,none,-1,70.0,1,-1,1,0
+verse588,8,T1,0,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,9,T2,0,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,10,T3,0,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,11,T4,0,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,12,T5,0,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,13,T6,0,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,14,T7,1,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,15,T8,1,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,16,T9,1,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,17,T10,1,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,18,T11,1,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,19,T12,1,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,20,L1,2,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,21,L2,2,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,22,L3,2,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,23,L4,2,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse588,24,L5,2,-1,,verse588,none,-1,82.0,1,-1,1,0
+verse593,8,T1,0,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,9,T2,0,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,10,T3,0,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,11,T4,0,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,12,T5,0,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,13,T6,0,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,14,T7,1,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,15,T8,1,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,16,T9,1,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,17,T10,1,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,18,T11,1,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,19,T12,1,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,20,L1,2,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,21,L2,2,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,22,L3,2,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,23,L4,2,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,24,L5,2,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse593,25,L6,2,-1,,verse593,none,-1,40.0,1,-1,0,0
+verse594,15,T8,1,-1,,verse594,none,-1,30.0,1,-1,0,0
+verse594,16,T9,1,-1,,verse594,none,-1,30.0,1,-1,0,0
+verse594,17,T10,1,-1,,verse594,none,-1,30.0,1,-1,0,0
+verse594,18,T11,1,-1,,verse594,none,-1,30.0,1,-1,0,0
+verse594,19,T12,1,-1,,verse594,none,-1,30.0,1,-1,0,0
+verse594,20,L1,2,-1,,verse594,none,-1,30.0,1,-1,0,0
+verse594,21,L2,2,-1,,verse594,none,-1,30.0,1,-1,0,0
+verse594,22,L3,2,-1,,verse594,none,-1,30.0,1,-1,0,0
+verse594,23,L4,2,-1,,verse594,none,-1,30.0,1,-1,0,0
+verse596,9,T2,0,-1,,verse596,none,-1,62.0,1,-1,0,0
+verse596,10,T3,0,-1,,verse596,none,-1,62.0,1,-1,0,0
+verse596,11,T4,0,-1,,verse596,none,-1,62.0,1,-1,0,0
+verse596,12,T5,0,-1,,verse596,none,-1,62.0,1,-1,0,0
+verse596,13,T6,0,-1,,verse596,none,-1,62.0,1,-1,0,0
+verse596,14,T7,1,-1,,verse596,none,-1,62.0,1,-1,0,0
+verse596,15,T8,1,-1,,verse596,none,-1,62.0,1,-1,0,0
+verse596,16,T9,1,-1,,verse596,none,-1,62.0,1,-1,0,0
+verse596,17,T10,1,-1,,verse596,none,-1,62.0,1,-1,0,0
+verse596,18,T11,1,-1,,verse596,none,-1,62.0,1,-1,0,0
+verse605,8,T1,0,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,9,T2,0,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,10,T3,0,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,11,T4,0,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,12,T5,0,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,13,T6,0,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,14,T7,1,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,15,T8,1,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,16,T9,1,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,17,T10,1,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,18,T11,1,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,19,T12,1,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,20,L1,2,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,21,L2,2,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,22,L3,2,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,23,L4,2,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,24,L5,2,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse605,25,L6,2,-1,,verse605,none,-1,38.0,1,-1,0,0
+verse619,8,T1,0,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,9,T2,0,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,10,T3,0,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,11,T4,0,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,12,T5,0,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,13,T6,0,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,14,T7,1,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,15,T8,1,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,16,T9,1,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,17,T10,1,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,18,T11,1,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,19,T12,1,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,20,L1,2,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,21,L2,2,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,22,L3,2,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,23,L4,2,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,24,L5,2,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse619,25,L6,2,-1,,verse619,none,-1,80.0,0,-1,1,0
+verse629,18,T11,1,-1,,verse629,none,-1,22.0,0,-1,0,0
+verse629,19,T12,1,-1,,verse629,none,-1,22.0,0,-1,0,0
+verse629,20,L1,2,-1,,verse629,none,-1,22.0,0,-1,0,0
+verse629,21,L2,2,-1,,verse629,none,-1,22.0,0,-1,0,0
+verse629,22,L3,2,-1,,verse629,none,-1,22.0,0,-1,0,0
+verse629,23,L4,2,-1,,verse629,none,-1,22.0,0,-1,0,0
+verse629,24,L5,2,-1,,verse629,none,-1,22.0,0,-1,0,0
+verse631,8,T1,0,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,9,T2,0,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,10,T3,0,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,11,T4,0,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,12,T5,0,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,13,T6,0,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,14,T7,1,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,15,T8,1,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,16,T9,1,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,17,T10,1,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,18,T11,1,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,19,T12,1,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,20,L1,2,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,21,L2,2,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,22,L3,2,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,23,L4,2,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse631,24,L5,2,-1,,verse631,none,-1,64.0,1,-1,0,0
+verse641,8,T1,0,-1,,verse641,none,-1,82.0,0,-1,1,0
+verse641,9,T2,0,-1,,verse641,none,-1,82.0,0,-1,1,0
+verse642,8,T1,0,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,9,T2,0,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,10,T3,0,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,11,T4,0,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,12,T5,0,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,13,T6,0,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,14,T7,1,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,15,T8,1,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,16,T9,1,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,17,T10,1,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,18,T11,1,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,20,L1,2,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,21,L2,2,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,22,L3,2,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,23,L4,2,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,24,L5,2,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse642,25,L6,2,-1,,verse642,none,-1,32.0,0,-1,0,0
+verse646,8,T1,0,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,9,T2,0,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,10,T3,0,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,11,T4,0,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,12,T5,0,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,13,T6,0,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,14,T7,1,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,15,T8,1,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,16,T9,1,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,17,T10,1,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,18,T11,1,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,19,T12,1,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,20,L1,2,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,21,L2,2,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,22,L3,2,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,23,L4,2,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse646,24,L5,2,-1,,verse646,none,-1,40.0,0,-1,0,0
+verse807,17,T10,1,-1,,verse807,none,-1,59.0,1,-1,0,0
+verse807,18,T11,1,-1,,verse807,none,-1,59.0,1,-1,0,0
+verse807,19,T12,1,-1,,verse807,none,-1,59.0,1,-1,0,0
+verse807,20,L1,2,-1,,verse807,none,-1,59.0,1,-1,0,0
+verse807,21,L2,2,-1,,verse807,none,-1,59.0,1,-1,0,0
+verse807,22,L3,2,-1,,verse807,none,-1,59.0,1,-1,0,0
+verse807,23,L4,2,-1,,verse807,none,-1,59.0,1,-1,0,0
+verse807,24,L5,2,-1,,verse807,none,-1,59.0,1,-1,0,0
+verse808,17,T10,1,-1,,verse808,none,-1,71.0,0,-1,1,0
+verse808,18,T11,1,-1,,verse808,none,-1,71.0,0,-1,1,0
+verse808,19,T12,1,-1,,verse808,none,-1,71.0,0,-1,1,0
+verse808,20,L1,2,-1,,verse808,none,-1,71.0,0,-1,1,0
+verse808,21,L2,2,-1,,verse808,none,-1,71.0,0,-1,1,0
+verse808,22,L3,2,-1,,verse808,none,-1,71.0,0,-1,1,0
+verse808,23,L4,2,-1,,verse808,none,-1,71.0,0,-1,1,0
+verse808,24,L5,2,-1,,verse808,none,-1,71.0,0,-1,1,0
+verse811,16,T9,1,-1,,verse811,none,-1,49.0,1,-1,0,0
+verse811,17,T10,1,-1,,verse811,none,-1,49.0,1,-1,0,0
+verse811,18,T11,1,-1,,verse811,none,-1,49.0,1,-1,0,0
+verse811,19,T12,1,-1,,verse811,none,-1,49.0,1,-1,0,0
+verse811,20,L1,2,-1,,verse811,none,-1,49.0,1,-1,0,0
+verse811,21,L2,2,-1,,verse811,none,-1,49.0,1,-1,0,0
+verse811,22,L3,2,-1,,verse811,none,-1,49.0,1,-1,0,0
+verse811,23,L4,2,-1,,verse811,none,-1,49.0,1,-1,0,0
+verse811,24,L5,2,-1,,verse811,none,-1,49.0,1,-1,0,0
+verse818,16,T9,1,-1,,verse818,none,-1,66.0,1,-1,1,0
+verse818,17,T10,1,-1,,verse818,none,-1,66.0,1,-1,1,0
+verse818,18,T11,1,-1,,verse818,none,-1,66.0,1,-1,1,0
+verse818,19,T12,1,-1,,verse818,none,-1,66.0,1,-1,1,0
+verse818,20,L1,2,-1,,verse818,none,-1,66.0,1,-1,1,0
+verse818,21,L2,2,-1,,verse818,none,-1,66.0,1,-1,1,0
+verse818,22,L3,2,-1,,verse818,none,-1,66.0,1,-1,1,0
+verse818,23,L4,2,-1,,verse818,none,-1,66.0,1,-1,1,0
+verse818,24,L5,2,-1,,verse818,none,-1,66.0,1,-1,1,0
+verse820,17,T10,1,-1,,verse820,none,-1,30.0,1,-1,0,0
+verse820,18,T11,1,-1,,verse820,none,-1,30.0,1,-1,0,0
+verse820,19,T12,1,-1,,verse820,none,-1,30.0,1,-1,0,0
+verse820,20,L1,2,-1,,verse820,none,-1,30.0,1,-1,0,0
+verse820,21,L2,2,-1,,verse820,none,-1,30.0,1,-1,0,0
+verse820,22,L3,2,-1,,verse820,none,-1,30.0,1,-1,0,0
+verse820,23,L4,2,-1,,verse820,none,-1,30.0,1,-1,0,0
+verse820,24,L5,2,-1,,verse820,none,-1,30.0,1,-1,0,0
+verse823,8,T1,0,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,9,T2,0,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,10,T3,0,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,11,T4,0,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,12,T5,0,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,13,T6,0,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,14,T7,1,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,15,T8,1,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,16,T9,1,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,17,T10,1,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,18,T11,1,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,19,T12,1,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,20,L1,2,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,21,L2,2,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,22,L3,2,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,23,L4,2,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse823,24,L5,2,-1,,verse823,none,-1,75.0,1,-1,1,0
+verse824,16,T9,1,-1,,verse824,none,-1,51.0,0,-1,0,0
+verse824,17,T10,1,-1,,verse824,none,-1,51.0,0,-1,0,0
+verse824,18,T11,1,-1,,verse824,none,-1,51.0,0,-1,0,0
+verse824,19,T12,1,-1,,verse824,none,-1,51.0,0,-1,0,0
+verse824,20,L1,2,-1,,verse824,none,-1,51.0,0,-1,0,0
+verse824,21,L2,2,-1,,verse824,none,-1,51.0,0,-1,0,0
+verse824,22,L3,2,-1,,verse824,none,-1,51.0,0,-1,0,0
+verse824,23,L4,2,-1,,verse824,none,-1,51.0,0,-1,0,0
+verse824,24,L5,2,-1,,verse824,none,-1,51.0,0,-1,0,0
+verse825,17,T10,1,-1,,verse825,none,-1,67.0,1,-1,1,0
+verse825,18,T11,1,-1,,verse825,none,-1,67.0,1,-1,1,0
+verse825,19,T12,1,-1,,verse825,none,-1,67.0,1,-1,1,0
+verse825,20,L1,2,-1,,verse825,none,-1,67.0,1,-1,1,0
+verse825,21,L2,2,-1,,verse825,none,-1,67.0,1,-1,1,0
+verse825,22,L3,2,-1,,verse825,none,-1,67.0,1,-1,1,0
+verse825,23,L4,2,-1,,verse825,none,-1,67.0,1,-1,1,0
+verse825,24,L5,2,-1,,verse825,none,-1,67.0,1,-1,1,0
+verse833,14,T7,1,-1,,verse833,none,-1,83.0,1,-1,1,0
+verse833,15,T8,1,-1,,verse833,none,-1,83.0,1,-1,1,0
+verse833,16,T9,1,-1,,verse833,none,-1,83.0,1,-1,1,0
+verse833,17,T10,1,-1,,verse833,none,-1,83.0,1,-1,1,0
+verse833,18,T11,1,-1,,verse833,none,-1,83.0,1,-1,1,0
+verse833,19,T12,1,-1,,verse833,none,-1,83.0,1,-1,1,0
+verse833,20,L1,2,-1,,verse833,none,-1,83.0,1,-1,1,0
+verse833,21,L2,2,-1,,verse833,none,-1,83.0,1,-1,1,0
+verse833,22,L3,2,-1,,verse833,none,-1,83.0,1,-1,1,0
+verse833,23,L4,2,-1,,verse833,none,-1,83.0,1,-1,1,0
+verse833,24,L5,2,-1,,verse833,none,-1,83.0,1,-1,1,0
+verse835,18,T11,1,-1,,verse835,none,-1,59.0,1,-1,0,0
+verse835,19,T12,1,-1,,verse835,none,-1,59.0,1,-1,0,0
+verse835,20,L1,2,-1,,verse835,none,-1,59.0,1,-1,0,0
+verse835,21,L2,2,-1,,verse835,none,-1,59.0,1,-1,0,0
+verse835,22,L3,2,-1,,verse835,none,-1,59.0,1,-1,0,0
+verse835,23,L4,2,-1,,verse835,none,-1,59.0,1,-1,0,0
+verse835,24,L5,2,-1,,verse835,none,-1,59.0,1,-1,0,0

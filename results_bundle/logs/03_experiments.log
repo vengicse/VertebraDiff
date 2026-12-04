@@ -1,0 +1,193 @@
+===== stage diffusion =====
+/workspace/VertebraDiff/src/diffusion.py:182: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  log.append(dict(step=it, loss=float(loss), loss_mc=float(loss_mc), sec=time.time() - t0))
+[vdiff f0] step 0 loss 2.1259 mc 0.2150 2s
+[vdiff f0] step 1000 loss 0.1334 mc 0.1075 236s
+[vdiff f0] step 2000 loss 0.1783 mc 0.1034 473s
+[vdiff f0] step 3000 loss 0.1679 mc 0.1401 710s
+[vdiff f0] step 4000 loss 0.2412 mc 0.1229 946s
+[vdiff_noanat f0] step 0 loss 1.0943 mc 0.0000 1s
+[vdiff_noanat f0] step 1000 loss 0.0594 mc 0.0000 237s
+[vdiff_noanat f0] step 2000 loss 0.0810 mc 0.0000 473s
+[vdiff_noanat f0] step 3000 loss 0.0780 mc 0.0000 710s
+[vdiff_noanat f0] step 4000 loss 0.1129 mc 0.0000 946s
+[vdiff_nomask f0] step 0 loss 1.1949 mc 0.0000 1s
+[vdiff_nomask f0] step 1000 loss 0.0581 mc 0.0000 237s
+[vdiff_nomask f0] step 2000 loss 0.0872 mc 0.0000 473s
+[vdiff_nomask f0] step 3000 loss 0.0832 mc 0.0000 709s
+[vdiff_nomask f0] step 4000 loss 0.1146 mc 0.0000 946s
+[cddpm f0] step 0 loss 1.1978 mc 0.0000 1s
+[cddpm f0] step 1000 loss 0.0523 mc 0.0000 237s
+[cddpm f0] step 2000 loss 0.0957 mc 0.0000 473s
+[cddpm f0] step 3000 loss 0.0726 mc 0.0000 709s
+[cddpm f0] step 4000 loss 0.1399 mc 0.0000 945s
+[vdiff f1] step 0 loss 2.1431 mc 0.2166 1s
+[vdiff f1] step 1000 loss 0.1288 mc 0.1171 238s
+[vdiff f1] step 2000 loss 0.1792 mc 0.1027 475s
+[vdiff f1] step 3000 loss 0.1424 mc 0.1453 711s
+[vdiff f1] step 4000 loss 0.2661 mc 0.1290 948s
+[vdiff_noanat f1] step 0 loss 1.0939 mc 0.0000 1s
+[vdiff_noanat f1] step 1000 loss 0.0557 mc 0.0000 237s
+[vdiff_noanat f1] step 2000 loss 0.0836 mc 0.0000 474s
+[vdiff_noanat f1] step 3000 loss 0.0630 mc 0.0000 710s
+[vdiff_noanat f1] step 4000 loss 0.1235 mc 0.0000 946s
+[vdiff_nomask f1] step 0 loss 1.1952 mc 0.0000 1s
+[vdiff_nomask f1] step 1000 loss 0.0533 mc 0.0000 237s
+[vdiff_nomask f1] step 2000 loss 0.0892 mc 0.0000 473s
+[vdiff_nomask f1] step 3000 loss 0.0835 mc 0.0000 710s
+[vdiff_nomask f1] step 4000 loss 0.0968 mc 0.0000 946s
+[cddpm f1] step 0 loss 1.1980 mc 0.0000 1s
+[cddpm f1] step 1000 loss 0.0542 mc 0.0000 237s
+[cddpm f1] step 2000 loss 0.0881 mc 0.0000 473s
+[cddpm f1] step 3000 loss 0.0749 mc 0.0000 709s
+[cddpm f1] step 4000 loss 0.1262 mc 0.0000 945s
+[vdiff f2] step 0 loss 2.1320 mc 0.2224 1s
+[vdiff f2] step 1000 loss 0.1290 mc 0.1194 237s
+[vdiff f2] step 2000 loss 0.1853 mc 0.1044 474s
+[vdiff f2] step 3000 loss 0.1433 mc 0.1414 711s
+[vdiff f2] step 4000 loss 0.2437 mc 0.1273 948s
+[vdiff_noanat f2] step 0 loss 1.0951 mc 0.0000 1s
+[vdiff_noanat f2] step 1000 loss 0.0559 mc 0.0000 237s
+[vdiff_noanat f2] step 2000 loss 0.0868 mc 0.0000 473s
+[vdiff_noanat f2] step 3000 loss 0.0638 mc 0.0000 710s
+[vdiff_noanat f2] step 4000 loss 0.1130 mc 0.0000 946s
+[vdiff_nomask f2] step 0 loss 1.1949 mc 0.0000 1s
+[vdiff_nomask f2] step 1000 loss 0.0498 mc 0.0000 237s
+[vdiff_nomask f2] step 2000 loss 0.0854 mc 0.0000 473s
+[vdiff_nomask f2] step 3000 loss 0.0729 mc 0.0000 709s
+[vdiff_nomask f2] step 4000 loss 0.1123 mc 0.0000 945s
+[cddpm f2] step 0 loss 1.1975 mc 0.0000 1s
+[cddpm f2] step 1000 loss 0.0562 mc 0.0000 237s
+[cddpm f2] step 2000 loss 0.0957 mc 0.0000 473s
+[cddpm f2] step 3000 loss 0.0745 mc 0.0000 708s
+[cddpm f2] step 4000 loss 0.1151 mc 0.0000 944s
+[vdiff f3] step 0 loss 2.1642 mc 0.2122 1s
+[vdiff f3] step 1000 loss 0.1264 mc 0.1170 237s
+[vdiff f3] step 2000 loss 0.1738 mc 0.1050 474s
+[vdiff f3] step 3000 loss 0.1456 mc 0.1304 711s
+[vdiff f3] step 4000 loss 0.2215 mc 0.1263 947s
+[vdiff_noanat f3] step 0 loss 1.0945 mc 0.0000 1s
+[vdiff_noanat f3] step 1000 loss 0.0531 mc 0.0000 237s
+[vdiff_noanat f3] step 2000 loss 0.0823 mc 0.0000 473s
+[vdiff_noanat f3] step 3000 loss 0.0640 mc 0.0000 709s
+[vdiff_noanat f3] step 4000 loss 0.1019 mc 0.0000 946s
+[vdiff_nomask f3] step 0 loss 1.1934 mc 0.0000 1s
+[vdiff_nomask f3] step 1000 loss 0.0477 mc 0.0000 237s
+[vdiff_nomask f3] step 2000 loss 0.0788 mc 0.0000 473s
+[vdiff_nomask f3] step 3000 loss 0.0702 mc 0.0000 709s
+[vdiff_nomask f3] step 4000 loss 0.1133 mc 0.0000 944s
+[cddpm f3] step 0 loss 1.1981 mc 0.0000 1s
+[cddpm f3] step 1000 loss 0.0609 mc 0.0000 236s
+[cddpm f3] step 2000 loss 0.0754 mc 0.0000 472s
+[cddpm f3] step 3000 loss 0.0727 mc 0.0000 708s
+[cddpm f3] step 4000 loss 0.1437 mc 0.0000 944s
+[vdiff f4] step 0 loss 2.1241 mc 0.2202 1s
+[vdiff f4] step 1000 loss 0.1031 mc 0.1190 237s
+[vdiff f4] step 2000 loss 0.1696 mc 0.1130 474s
+[vdiff f4] step 3000 loss 0.1391 mc 0.1444 711s
+[vdiff f4] step 4000 loss 0.2502 mc 0.1154 948s
+[vdiff_noanat f4] step 0 loss 1.0926 mc 0.0000 1s
+[vdiff_noanat f4] step 1000 loss 0.0422 mc 0.0000 237s
+[vdiff_noanat f4] step 2000 loss 0.0771 mc 0.0000 473s
+[vdiff_noanat f4] step 3000 loss 0.0612 mc 0.0000 709s
+[vdiff_noanat f4] step 4000 loss 0.1176 mc 0.0000 945s
+[vdiff_nomask f4] step 0 loss 1.1956 mc 0.0000 1s
+[vdiff_nomask f4] step 1000 loss 0.0479 mc 0.0000 237s
+[vdiff_nomask f4] step 2000 loss 0.0877 mc 0.0000 473s
+[vdiff_nomask f4] step 3000 loss 0.0658 mc 0.0000 709s
+[vdiff_nomask f4] step 4000 loss 0.1039 mc 0.0000 945s
+[cddpm f4] step 0 loss 1.1967 mc 0.0000 1s
+[cddpm f4] step 1000 loss 0.0611 mc 0.0000 237s
+[cddpm f4] step 2000 loss 0.0873 mc 0.0000 473s
+[cddpm f4] step 3000 loss 0.0787 mc 0.0000 709s
+[cddpm f4] step 4000 loss 0.1278 mc 0.0000 945s
+===== stage gan =====
+===== stage synth =====
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+  0%|          | 0.00/44.7M [00:00<?, ?B/s] 20%|██        | 9.00M/44.7M [00:00<00:00, 93.9MB/s] 45%|████▌     | 20.2M/44.7M [00:00<00:00, 108MB/s]  70%|███████   | 31.4M/44.7M [00:00<00:00, 112MB/s] 95%|█████████▌| 42.6M/44.7M [00:00<00:00, 114MB/s]100%|██████████| 44.7M/44.7M [00:00<00:00, 112MB/s]
+/workspace/VertebraDiff/src/diffusion.py:217: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  c = [torch.as_tensor(np.asarray(a[i:i + bs]), device=dev, dtype=torch.long) for a in (g, sex, vendor, region)]
+===== stage quality =====
+Downloading: "https://github.com/toshas/torch-fidelity/releases/download/v0.2.0/weights-inception-2015-12-05-6726825d.pth" to /root/.cache/torch/hub/checkpoints/weights-inception-2015-12-05-6726825d.pth
+  0%|          | 0.00/91.2M [00:00<?, ?B/s] 11%|█         | 9.88M/91.2M [00:00<00:00, 103MB/s] 22%|██▏       | 19.8M/91.2M [00:00<00:01, 39.1MB/s] 28%|██▊       | 25.4M/91.2M [00:00<00:01, 38.1MB/s] 33%|███▎      | 30.1M/91.2M [00:00<00:01, 38.2MB/s] 38%|███▊      | 34.4M/91.2M [00:00<00:01, 39.1MB/s] 42%|████▏     | 38.6M/91.2M [00:00<00:01, 39.8MB/s] 47%|████▋     | 42.8M/91.2M [00:01<00:01, 36.0MB/s] 53%|█████▎    | 48.4M/91.2M [00:01<00:01, 41.7MB/s] 58%|█████▊    | 52.8M/91.2M [00:01<00:01, 40.3MB/s] 66%|██████▌   | 60.1M/91.2M [00:01<00:00, 43.8MB/s] 77%|███████▋  | 70.1M/91.2M [00:01<00:00, 49.3MB/s] 83%|████████▎ | 75.9M/91.2M [00:01<00:00, 51.6MB/s] 89%|████████▊ | 80.9M/91.2M [00:01<00:00, 48.2MB/s] 94%|█████████▍| 85.6M/91.2M [00:02<00:00, 47.4MB/s] 99%|█████████▉| 90.2M/91.2M [00:02<00:00, 32.7MB/s]100%|██████████| 91.2M/91.2M [00:02<00:00, 41.2MB/s]
+/usr/local/lib/python3.11/dist-packages/torchmetrics/utilities/prints.py:43: UserWarning: Metric `Kernel Inception Distance` will save all extracted features in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)  # noqa: B028
+vdiff {'fid': 123.26228332519531, 'kid': 26.552308350801468, 'kid_sd': 6.686828099191189, 'cond_acc': 0.6951219512195121, 'grade_mae': 0.4924930563317015, 'n': 82, 'anat_dice': 0.5243885790438446, 'morph_acc': 0.34146341463414637, 'morph_acc1': 0.7926829268292683}
+vdiff_candidates {'fid': 130.76129150390625, 'kid': 77.5841698050499, 'kid_sd': 10.856028646230698, 'cond_acc': 0.03436426116838488, 'grade_mae': 1.8563236166158408, 'n': 1746, 'anat_dice': 0.6597719460630779, 'morph_acc': 0.34306987399770905, 'morph_acc1': 0.7517241379310344}
+vdiff_nofilter {'fid': 131.91319274902344, 'kid': 78.32912355661392, 'kid_sd': 12.188591994345188, 'cond_acc': 0.033218785796105384, 'grade_mae': 1.8723164413251996, 'n': 873, 'anat_dice': 0.6604852732269549, 'morph_acc': 0.3333333333333333, 'morph_acc1': 0.754325259515571}
+vdiff_realmask {'fid': 92.15015411376953, 'kid': 24.548042565584183, 'kid_sd': 6.873851176351309, 'cond_acc': 0.872852233676976, 'grade_mae': 0.2751721568324898, 'n': 291, 'anat_dice': 0.5541835639828049, 'morph_acc': 0.3333333333333333, 'morph_acc1': 0.6979166666666666}
+vdiff_nobias {'fid': 124.13261413574219, 'kid': 31.487584114074707, 'kid_sd': 5.924375727772713, 'cond_acc': 0.7029702970297029, 'grade_mae': 0.42264711842835595, 'n': 101, 'anat_dice': 0.5493096336016341, 'morph_acc': 0.3564356435643564, 'morph_acc1': 0.8118811881188119}
+vdiff_noanat {'fid': 127.39891052246094, 'kid': 17.146790400147438, 'kid_sd': 4.036316182464361, 'cond_acc': 0.7027027027027027, 'grade_mae': 0.3767722181187924, 'n': 74, 'anat_dice': 0.4986730835844695, 'morph_acc': 0.32432432432432434, 'morph_acc1': 0.7432432432432432}
+vdiff_nomask {'fid': 157.6241455078125, 'kid': 26.360977441072464, 'kid_sd': 7.966790348291397, 'cond_acc': 0.6428571428571429, 'grade_mae': 0.36994102688233205, 'n': 42}
+cddpm {'fid': 164.53663635253906, 'kid': 125.07794797420502, 'kid_sd': 19.384413957595825, 'cond_acc': 0.045924225028702644, 'grade_mae': 1.7672372299651855, 'n': 871}
+cgan {'fid': 303.3466491699219, 'kid': 269.0286338329315, 'kid_sd': 11.914423666894436, 'cond_acc': 0.0, 'grade_mae': 1.6880041398144177, 'n': 873}
+guidance {'w': 1.0, 'fid': 144.65492248535156, 'kid': 101.51267051696777, 'cond_acc': 0.32608695652173914, 'grade_mae': 1.349510098241569, 'anat_dice': 0.6680457701232262, 'morph_acc': 0.2639751552795031}
+guidance {'w': 1.5, 'fid': 143.379150390625, 'kid': 105.60287535190582, 'cond_acc': 0.3167701863354037, 'grade_mae': 1.3542220960276101, 'anat_dice': 0.6605427477274284, 'morph_acc': 0.2639751552795031}
+guidance {'w': 2.0, 'fid': 141.52713012695312, 'kid': 103.54644060134888, 'cond_acc': 0.3136645962732919, 'grade_mae': 1.3502781325390327, 'anat_dice': 0.6531383227296016, 'morph_acc': 0.2701863354037267}
+guidance {'w': 3.0, 'fid': 137.45896911621094, 'kid': 96.92902863025665, 'cond_acc': 0.3167701863354037, 'grade_mae': 1.3449048369783223, 'anat_dice': 0.6412228319672268, 'morph_acc': 0.27639751552795033}
+guidance {'w': 4.0, 'fid': 133.42599487304688, 'kid': 94.11109983921051, 'cond_acc': 0.32608695652173914, 'grade_mae': 1.325937061875997, 'anat_dice': 0.632904382195345, 'morph_acc': 0.2888198757763975}
+===== stage classify =====
+ERM seed0: 176s
+ERM seed1: 175s
+ERM+Aug seed0: 196s
+ERM+Aug seed1: 188s
+ROS seed0: 187s
+ROS seed1: 188s
+Focal seed0: 191s
+Focal seed1: 203s
+CB-Focal seed0: 204s
+CB-Focal seed1: 192s
+LDAM-DRW seed0: 194s
+LDAM-DRW seed1: 192s
+Mixup seed0: 191s
+Mixup seed1: 198s
+cGAN-Aug seed0: 246s
+cGAN-Aug seed1: 238s
+cDDPM-Aug seed0: 233s
+cDDPM-Aug seed1: 236s
+VertebraDiff (ours) seed0: 206s
+VertebraDiff (ours) seed1: 201s
+w/o anatomy-aware filter seed0: 249s
+w/o anatomy-aware filter seed1: 234s
+w/o morphometric counterfactuals seed0: 209s
+w/o morphometric counterfactuals seed1: 211s
+w/o bias-aware budget & sampler seed0: 199s
+w/o bias-aware budget & sampler seed1: 196s
+w/o anatomy losses (Eqs. 3-4) seed0: 199s
+w/o anatomy losses (Eqs. 3-4) seed1: 195s
+w/o anatomy conditioning seed0: 192s
+w/o anatomy conditioning seed1: 190s
+w/o synthetic data seed0: 191s
+w/o synthetic data seed1: 194s
+===== stage evaluate =====
+/usr/local/lib/python3.11/dist-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/usr/local/lib/python3.11/dist-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/usr/local/lib/python3.11/dist-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/usr/local/lib/python3.11/dist-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/usr/local/lib/python3.11/dist-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/usr/local/lib/python3.11/dist-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+                                  macro_auroc_mean  macro_f1_mean  bal_acc_mean
+method                                                                         
+CB-Focal                                    0.8131         0.4709        0.4554
+ERM                                         0.8071         0.4127        0.3792
+ERM+Aug                                     0.8290         0.5008        0.4696
+Focal                                       0.8194         0.4615        0.4319
+LDAM-DRW                                    0.7671         0.5475        0.5248
+Mixup                                       0.8359         0.4529        0.4132
+ROS                                         0.8393         0.4751        0.4393
+VertebraDiff (ours)                         0.8487         0.5045        0.4739
+cDDPM-Aug                                   0.8539         0.5172        0.4857
+cGAN-Aug                                    0.8595         0.5335        0.4966
+w/o anatomy conditioning                    0.8329         0.4970        0.4602
+w/o anatomy losses (Eqs. 3-4)               0.8460         0.5193        0.4819
+w/o anatomy-aware filter                    0.8608         0.5295        0.5011
+w/o bias-aware budget & sampler             0.8362         0.5103        0.4798
+w/o morphometric counterfactuals            0.8407         0.4962        0.4628
+w/o synthetic data                          0.8351         0.5022        0.4625
